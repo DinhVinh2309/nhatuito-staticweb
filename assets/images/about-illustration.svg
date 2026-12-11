@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5EC"/>
+      <stop offset="100%" stop-color="#FFFDF7"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7F2E8"/>
+      <stop offset="100%" stop-color="#B8E0D2"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFE69A"/>
+      <stop offset="100%" stop-color="#FCD5CE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Sun & Soft Clouds -->
+  <circle cx="660" cy="110" r="56" fill="#FFE69A"/>
+  <circle cx="660" cy="110" r="76" fill="#FFE69A" opacity="0.28"/>
+  <g fill="#FFFFFF" opacity="0.92">
+    <ellipse cx="150" cy="108" rx="58" ry="26"/>
+    <ellipse cx="190" cy="100" rx="44" ry="24"/>
+    <ellipse cx="470" cy="86" rx="46" ry="20"/>
+    <ellipse cx="505" cy="92" rx="34" ry="18"/>
+  </g>
+  <!-- Hills -->
+  <path d="M0 430 Q220 340 460 410 T800 385 L800 600 L0 600 Z" fill="url(#hill2)" opacity="0.55"/>
+  <path d="M0 460 Q250 390 520 450 T800 430 L800 600 L0 600 Z" fill="url(#hill1)"/>
+  <!-- Little Sprout & Heart Tree in Center -->
+  <path d="M400 455 Q402 340 400 280" stroke="#7A5C58" stroke-width="10" stroke-linecap="round"/>
+  <path d="M400 365 Q362 340 348 316" stroke="#7A5C58" stroke-width="7" stroke-linecap="round"/>
+  <path d="M400 345 Q440 322 456 298" stroke="#7A5C58" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="400" cy="242" r="74" fill="#B8E0D2"/>
+  <circle cx="342" cy="272" r="52" fill="#D7F2E8"/>
+  <circle cx="458" cy="272" r="52" fill="#D7F2E8"/>
+  <circle cx="400" cy="212" r="46" fill="#9ED6C3"/>
+  <!-- Blooming Pastel Hearts on Tree -->
+  <path d="M368 238 C368 229 356 226 353 234 C350 226 338 229 338 238 C338 248 353 257 353 257 C353 257 368 248 368 238Z" fill="#FFB5A7"/>
+  <path d="M454 246 C454 238 443 235 440 242 C437 235 426 238 426 246 C426 255 440 263 440 263 C440 263 454 255 454 246Z" fill="#FFE69A"/>
+  <path d="M412 206 C412 198 401 195 398 202 C395 195 384 198 384 206 C384 215 398 223 398 223 C398 223 412 215 412 206Z" fill="#F28482"/>
+  <!-- Cute Volunteer Left (watering sprout) -->
+  <g transform="translate(215, 315)">
+    <ellipse cx="45" cy="175" rx="44" ry="12" fill="#8DCBB5" opacity="0.5"/>
+    <!-- Body -->
+    <rect x="18" y="88" width="54" height="68" rx="24" fill="#FFB5A7" stroke="#3A3248" stroke-width="3.5"/>
+    <rect x="26" y="144" width="16" height="30" rx="8" fill="#6FAEE8" stroke="#3A3248" stroke-width="3"/>
+    <rect x="48" y="144" width="16" height="30" rx="8" fill="#6FAEE8" stroke="#3A3248" stroke-width="3"/>
+    <!-- Head -->
+    <circle cx="45" cy="52" r="32" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.5"/>
+    <path d="M13 48 C15 18 75 18 77 48 C65 36 25 36 13 48Z" fill="#4A3F5C"/>
+    <circle cx="34" cy="55" r="3.2" fill="#3A3248"/>
+    <circle cx="56" cy="55" r="3.2" fill="#3A3248"/>
+    <ellipse cx="27" cy="61" rx="5" ry="3" fill="#FF9E9E" opacity="0.65"/>
+    <ellipse cx="63" cy="61" rx="5" ry="3" fill="#FF9E9E" opacity="0.65"/>
+    <path d="M39 64 Q45 71 51 64" stroke="#3A3248" stroke-width="3" stroke-linecap="round"/>
+    <!-- Holding Book -->
+    <rect x="64" y="102" width="38" height="30" rx="6" transform="rotate(-10 64 102)" fill="#FFE69A" stroke="#3A3248" stroke-width="3"/>
+    <line x1="83" y1="100" x2="88" y2="128" stroke="#3A3248" stroke-width="2.5"/>
+  </g>
+  <!-- Cute Volunteer Right (planting flower) -->
+  <g transform="translate(500, 320)">
+    <ellipse cx="45" cy="172" rx="44" ry="12" fill="#8DCBB5" opacity="0.5"/>
+    <rect x="18" y="88" width="54" height="68" rx="24" fill="#D8CCF0" stroke="#3A3248" stroke-width="3.5"/>
+    <rect x="26" y="144" width="16" height="30" rx="8" fill="#5F5375" stroke="#3A3248" stroke-width="3"/>
+    <rect x="48" y="144" width="16" height="30" rx="8" fill="#5F5375" stroke="#3A3248" stroke-width="3"/>
+    <circle cx="45" cy="52" r="32" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.5"/>
+    <path d="M12 52 C14 14 78 14 78 52 C68 38 22 38 12 52Z" fill="#4A3F5C"/>
+    <circle cx="76" cy="40" r="11" fill="#4A3F5C"/>
+    <circle cx="34" cy="55" r="3.2" fill="#3A3248"/>
+    <circle cx="56" cy="55" r="3.2" fill="#3A3248"/>
+    <ellipse cx="27" cy="61" rx="5" ry="3" fill="#FF9E9E" opacity="0.65"/>
+    <ellipse cx="63" cy="61" rx="5" ry="3" fill="#FF9E9E" opacity="0.65"/>
+    <path d="M39 64 Q45 71 51 64" stroke="#3A3248" stroke-width="3" stroke-linecap="round"/>
+    <!-- Holding Sprout Pot -->
+    <path d="M-12 108 H22 L17 134 H-7 Z" fill="#FFB5A7" stroke="#3A3248" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M5 108 V92" stroke="#4DA387" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="-2" cy="92" rx="9" ry="5" transform="rotate(-25 -2 92)" fill="#7EC8AC"/>
+    <ellipse cx="12" cy="92" rx="9" ry="5" transform="rotate(25 12 92)" fill="#7EC8AC"/>
+  </g>
+  <!-- Little Flowers & Sparkles -->
+  <g>
+    <circle cx="130" cy="495" r="10" fill="#FFE69A"/>
+    <circle cx="130" cy="495" r="4" fill="#F28482"/>
+    <circle cx="335" cy="525" r="9" fill="#FFFFFF"/>
+    <circle cx="335" cy="525" r="4" fill="#FFE69A"/>
+    <circle cx="670" cy="500" r="10" fill="#FCD5CE"/>
+    <circle cx="670" cy="500" r="4" fill="#FFFFFF"/>
+    <circle cx="470" cy="535" r="8" fill="#D8CCF0"/>
+    <circle cx="470" cy="535" r="3.5" fill="#FFE69A"/>
+  </g>
+  <!-- Floating Sparkles -->
+  <path d="M275 180 L280 192 L292 197 L280 202 L275 214 L270 202 L258 197 L270 192 Z" fill="#F28482" opacity="0.7"/>
+  <path d="M560 195 L564 204 L573 208 L564 212 L560 221 L556 212 L547 208 L556 204 Z" fill="#9E86D8" opacity="0.7"/>
+</svg>

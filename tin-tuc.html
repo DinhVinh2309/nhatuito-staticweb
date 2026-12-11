@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tin tức & Hoạt động — Nhà Tụi Tớ</title>
+  <meta name="description" content="Cập nhật những bài viết mới nhất về các chuyến đi thiện nguyện, gây quỹ, góc sẻ chia và hoạt động cộng đồng của Nhà Tụi Tớ." />
+  <meta property="og:title" content="Tin tức & Hoạt động — Nhà Tụi Tớ" />
+  <meta property="og:description" content="Nơi lưu giữ những câu chuyện nhỏ xinh và các bài hoạt động mới nhất của Nhà Tụi Tớ." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nhatuito.io.vn/tin-tuc.html" />
+  <meta property="og:image" content="https://nhatuito.io.vn/assets/images/hero-illustration.jpg" />
+  <link rel="canonical" href="https://nhatuito.io.vn/tin-tuc.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Quicksand:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Trang chủ Nhà Tụi Tớ">
+        <span class="brand-icon">
+          <img src="assets/favicon.svg" alt="" width="34" height="34" />
+        </span>
+        <span>
+          Nhà Tụi Tớ
+          <span class="brand-sub">Công tác xã hội & Tình nguyện</span>
+        </span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="index.html#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="index.html#hoat-dong-noi-bat">Hoạt động</a></li>
+          <li><a href="index.html#hinh-tap-the">Hình tập thể</a></li>
+          <li><a href="index.html#sap-toi">Sắp tới</a></li>
+          <li><a href="tin-tuc.html" class="active">Tin tức</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="index.html#sap-toi" class="btn btn-primary btn-sm">
+          Tham gia ngay <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu di động">
+    <ul>
+      <li><a href="index.html">🏡 Trang chủ</a></li>
+      <li><a href="index.html#gioi-thieu">💛 Về Nhà Tụi Tớ</a></li>
+      <li><a href="index.html#hoat-dong-noi-bat">🌟 Hoạt động nổi bật</a></li>
+      <li><a href="index.html#hinh-tap-the">📸 Hình tập thể</a></li>
+      <li><a href="index.html#sap-toi">🗓️ Hoạt động sắp tới</a></li>
+      <li><a href="tin-tuc.html" class="active">📰 Tin tức</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="hero-bg-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-bg-blob hero-blob-2" aria-hidden="true"></div>
+
+      <div class="container reveal" style="position: relative; z-index: 2;">
+        <span class="section-kicker">📰 Bảng tin yêu thương</span>
+        <h1>Tin tức & Hoạt động Nhà Tụi Tớ</h1>
+        <p>
+          Nơi tụi tớ kể lại những chuyến đi thiện nguyện, các phiên chợ gây quỹ đáng yêu và biết bao câu chuyện hậu trường ấm áp của cả nhà.
+        </p>
+      </div>
+    </section>
+
+    <!-- News Content -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <!-- Spotlight Latest Post -->
+        <div id="news-spotlight"></div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="news-toolbar reveal">
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Lọc theo danh mục"></div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <label for="news-search" class="sr-only">Tìm kiếm bài viết</label>
+            <input
+              type="search"
+              id="news-search"
+              placeholder="Tìm bài viết (Trung Thu, sách...)"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="news-result-meta" id="news-result-meta"></div>
+
+        <!-- Posts Grid -->
+        <div class="cards-grid" id="news-grid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="news-empty" hidden>
+          <div class="empty-state-emoji">🌷</div>
+          <h3>Chưa tìm thấy bài viết phù hợp rồi!</h3>
+          <p>Bạn thử tìm bằng từ khóa khác hoặc chọn lại mục "Tất cả" để xem toàn bộ tin tức của Nhà Tụi Tớ nhé.</p>
+          <button type="button" class="btn btn-primary btn-sm" id="reset-filters-btn">
+            Xem tất cả bài viết
+          </button>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" class="btn btn-secondary" id="load-more-btn">
+            Xem thêm bài viết ✨
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="brand">
+            <span class="brand-icon">
+              <img src="assets/favicon.svg" alt="" width="34" height="34" />
+            </span>
+            <span>
+              Nhà Tụi Tớ
+              <span class="brand-sub">Gom nắng nhỏ, gửi yêu thương to</span>
+            </span>
+          </a>
+          <p>
+            Tổ chức công tác xã hội của những bạn trẻ nhiệt huyết, cùng nhau kiến tạo những chuyến đi thiện nguyện ấm áp, gần gũi và đầy sắc màu.
+          </p>
+          <div class="social-links">
+            <a class="social-pill" href="https://facebook.com" target="_blank" rel="noopener">📘 Facebook</a>
+            <a class="social-pill" href="https://instagram.com" target="_blank" rel="noopener">🌷 Instagram</a>
+            <a class="social-pill" href="https://tiktok.com" target="_blank" rel="noopener">🎵 TikTok</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Khám phá nhanh</h3>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="index.html#gioi-thieu">Về Nhà Tụi Tớ</a></li>
+            <li><a href="index.html#hoat-dong-noi-bat">Các hoạt động nổi bật</a></li>
+            <li><a href="index.html#hinh-tap-the">Hình tập thể</a></li>
+            <li><a href="index.html#sap-toi">Hoạt động sắp tới</a></li>
+            <li><a href="tin-tuc.html">Trang Tin tức</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Liên hệ tụi tớ</h3>
+          <ul>
+            <li><a href="mailto:xinchaonhatuito@gmail.com">✉️ xinchaonhatuito@gmail.com</a></li>
+            <li><a href="https://nhatuito.io.vn">🌐 nhatuito.io.vn</a></li>
+            <li><span>📍 TP. Hồ Chí Minh & các tỉnh thành</span></li>
+            <li><span>🕒 Sinh hoạt cuối tuần (T7 – CN)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Nhà Tụi Tớ. Mọi quyền được bảo lưu.</span>
+        <span>Làm bằng tất cả sự dịu dàng <span class="heart-beat">♥</span> dành cho cộng đồng</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Cuộn lên đầu trang">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/news.js"></script>
+</body>
+</html>

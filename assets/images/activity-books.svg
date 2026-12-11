@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FFF8EE"/>
+  <!-- Soft Pastel Wall Window -->
+  <rect x="64" y="54" width="170" height="190" rx="22" fill="#DBF0FF" stroke="#FFFFFF" stroke-width="10"/>
+  <line x1="149" y1="54" x2="149" y2="244" stroke="#FFFFFF" stroke-width="8"/>
+  <line x1="64" y1="149" x2="234" y2="149" stroke="#FFFFFF" stroke-width="8"/>
+  <circle cx="110" cy="100" r="22" fill="#FFE69A"/>
+  <!-- Cute Bunting Flags -->
+  <path d="M240 44 Q480 105 760 40" stroke="#D8CCF0" stroke-width="3"/>
+  <polygon points="310,58 340,66 322,94" fill="#FFB5A7"/>
+  <polygon points="370,68 400,72 384,102" fill="#FFE69A"/>
+  <polygon points="430,74 460,74 445,105" fill="#B8E0D2"/>
+  <polygon points="490,74 520,72 507,102" fill="#D8CCF0"/>
+  <polygon points="550,69 580,64 568,95" fill="#BDE0FE"/>
+  <polygon points="610,60 640,54 630,84" fill="#FFB5A7"/>
+  <!-- Wooden Bookshelf -->
+  <g transform="translate(260, 124)">
+    <rect x="0" y="0" width="280" height="310" rx="22" fill="#F4CFA0" stroke="#3A3248" stroke-width="4"/>
+    <rect x="18" y="20" width="244" height="76" rx="12" fill="#FFFDF7" stroke="#3A3248" stroke-width="3"/>
+    <rect x="18" y="114" width="244" height="76" rx="12" fill="#FFFDF7" stroke="#3A3248" stroke-width="3"/>
+    <rect x="18" y="208" width="244" height="76" rx="12" fill="#FFFDF7" stroke="#3A3248" stroke-width="3"/>
+    <!-- Row 1 Books -->
+    <rect x="30" y="34" width="24" height="60" rx="5" fill="#FFB5A7" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="57" y="42" width="22" height="52" rx="5" fill="#FFE69A" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="82" y="30" width="26" height="64" rx="5" fill="#B8E0D2" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="112" y="40" width="22" height="54" rx="5" fill="#D8CCF0" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="142" y="40" width="24" height="54" rx="5" transform="rotate(-12 142 40)" fill="#BDE0FE" stroke="#3A3248" stroke-width="2.5"/>
+    <!-- Little Potted Plant on Shelf 1 -->
+    <path d="M210 68 H242 L237 94 H215 Z" fill="#F28482" stroke="#3A3248" stroke-width="2.5"/>
+    <circle cx="226" cy="55" r="14" fill="#8CD4B9" stroke="#3A3248" stroke-width="2.5"/>
+    <!-- Row 2 Books -->
+    <rect x="34" y="128" width="26" height="60" rx="5" fill="#BDE0FE" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="64" y="136" width="24" height="52" rx="5" fill="#FFB5A7" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="92" y="126" width="22" height="62" rx="5" fill="#FFE69A" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="136" y="168" width="76" height="20" rx="5" fill="#B8E0D2" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="142" y="148" width="66" height="20" rx="5" fill="#D8CCF0" stroke="#3A3248" stroke-width="2.5"/>
+    <!-- Row 3 Books -->
+    <rect x="30" y="224" width="24" height="58" rx="5" fill="#D8CCF0" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="58" y="230" width="26" height="52" rx="5" fill="#B8E0D2" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="88" y="222" width="22" height="60" rx="5" fill="#FFB5A7" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="114" y="232" width="24" height="50" rx="5" fill="#FFE69A" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="144" y="226" width="26" height="56" rx="5" fill="#BDE0FE" stroke="#3A3248" stroke-width="2.5"/>
+    <rect x="176" y="236" width="22" height="46" rx="5" fill="#F28482" stroke="#3A3248" stroke-width="2.5"/>
+  </g>
+  <!-- Floor Rug -->
+  <ellipse cx="400" cy="450" rx="340" ry="34" fill="#FCD5CE" opacity="0.55"/>
+  <!-- Cute Volunteer Holding Stack of Books (Left) -->
+  <g transform="translate(110, 250)">
+    <rect x="16" y="84" width="58" height="72" rx="24" fill="#B8E0D2" stroke="#3A3248" stroke-width="3.5"/>
+    <rect x="24" y="148" width="17" height="36" rx="8" fill="#5F5375" stroke="#3A3248" stroke-width="3"/>
+    <rect x="49" y="148" width="17" height="36" rx="8" fill="#5F5375" stroke="#3A3248" stroke-width="3"/>
+    <circle cx="45" cy="48" r="32" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.5"/>
+    <path d="M14 44 C16 14 74 14 76 44 C64 34 26 34 14 44Z" fill="#4A3F5C"/>
+    <circle cx="34" cy="50" r="3" fill="#3A3248"/>
+    <circle cx="56" cy="50" r="3" fill="#3A3248"/>
+    <path d="M40 59 Q45 65 50 59" stroke="#3A3248" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Stack of Books -->
+    <rect x="64" y="106" width="58" height="16" rx="5" fill="#FFE69A" stroke="#3A3248" stroke-width="2.8"/>
+    <rect x="68" y="90" width="54" height="16" rx="5" fill="#FFB5A7" stroke="#3A3248" stroke-width="2.8"/>
+    <rect x="66" y="74" width="56" height="16" rx="5" fill="#D8CCF0" stroke="#3A3248" stroke-width="2.8"/>
+  </g>
+  <!-- Cute Volunteer Putting Book on Shelf (Right) -->
+  <g transform="translate(595, 255)">
+    <rect x="16" y="84" width="58" height="72" rx="24" fill="#FFE69A" stroke="#3A3248" stroke-width="3.5"/>
+    <rect x="24" y="148" width="17" height="34" rx="8" fill="#6FAEE8" stroke="#3A3248" stroke-width="3"/>
+    <rect x="49" y="148" width="17" height="34" rx="8" fill="#6FAEE8" stroke="#3A3248" stroke-width="3"/>
+    <circle cx="45" cy="48" r="32" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.5"/>
+    <path d="M14 44 C16 14 74 14 76 44 C64 34 26 34 14 44Z" fill="#4A3F5C"/>
+    <circle cx="34" cy="50" r="3" fill="#3A3248"/>
+    <circle cx="56" cy="50" r="3" fill="#3A3248"/>
+    <path d="M40 59 Q45 65 50 59" stroke="#3A3248" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <!-- Paper Plane -->
+  <path d="M620 120 L705 92 L658 148 L646 128 Z" fill="#FFFFFF" stroke="#3A3248" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M555 156 Q585 138 614 128" stroke="#F28482" stroke-width="2.5" stroke-dasharray="6 6"/>
+</svg>

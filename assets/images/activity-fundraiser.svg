@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#EFFAF6"/>
+  <!-- Sunny Sky & Soft Clouds -->
+  <circle cx="112" cy="94" r="46" fill="#FFE69A"/>
+  <circle cx="112" cy="94" r="64" fill="#FFE69A" opacity="0.28"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="640" cy="86" rx="64" ry="22"/>
+    <ellipse cx="685" cy="82" rx="44" ry="20"/>
+    <ellipse cx="320" cy="70" rx="48" ry="18"/>
+  </g>
+  <!-- Park Grass -->
+  <path d="M0 375 Q260 340 520 375 T800 360 L800 500 L0 500 Z" fill="#C6EBD9"/>
+  <!-- Cute Charity Stall Canopy -->
+  <g transform="translate(170, 128)">
+    <!-- Poles -->
+    <rect x="24" y="70" width="14" height="225" rx="6" fill="#E8C294" stroke="#3A3248" stroke-width="3.2"/>
+    <rect x="422" y="70" width="14" height="225" rx="6" fill="#E8C294" stroke="#3A3248" stroke-width="3.2"/>
+    <!-- Striped Pastel Awning -->
+    <path d="M4 72 L36 12 H424 L456 72 Z" fill="#FFB5A7" stroke="#3A3248" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M84 72 L102 12 H166 L156 72 Z" fill="#FFFDF7"/>
+    <path d="M226 72 L230 12 H294 L298 72 Z" fill="#FFFDF7"/>
+    <path d="M366 72 L358 12 H424 L456 72 Z" fill="#FFE69A"/>
+    <!-- Scalloped Edge -->
+    <g stroke="#3A3248" stroke-width="3">
+      <path d="M4 72 Q42 104 80 72" fill="#FFB5A7"/>
+      <path d="M80 72 Q118 104 156 72" fill="#FFFDF7"/>
+      <path d="M156 72 Q194 104 232 72" fill="#FFB5A7"/>
+      <path d="M232 72 Q270 104 308 72" fill="#FFFDF7"/>
+      <path d="M308 72 Q346 104 384 72" fill="#FFB5A7"/>
+      <path d="M384 72 Q420 104 456 72" fill="#FFE69A"/>
+    </g>
+    <!-- Cute Volunteers Behind Counter -->
+    <g transform="translate(96, 108)">
+      <rect x="12" y="64" width="54" height="58" rx="20" fill="#D8CCF0" stroke="#3A3248" stroke-width="3"/>
+      <circle cx="39" cy="36" r="28" fill="#FFE3D3" stroke="#3A3248" stroke-width="3"/>
+      <path d="M12 34 C14 10 64 10 66 34 C54 24 24 24 12 34Z" fill="#4A3F5C"/>
+      <circle cx="30" cy="38" r="2.8" fill="#3A3248"/>
+      <circle cx="48" cy="38" r="2.8" fill="#3A3248"/>
+      <path d="M34 46 Q39 51 44 46" stroke="#3A3248" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(274, 106)">
+      <rect x="12" y="64" width="54" height="58" rx="20" fill="#BDE0FE" stroke="#3A3248" stroke-width="3"/>
+      <circle cx="39" cy="36" r="28" fill="#FFE3D3" stroke="#3A3248" stroke-width="3"/>
+      <path d="M12 34 C14 10 64 10 66 34 C54 24 24 24 12 34Z" fill="#4A3F5C"/>
+      <circle cx="30" cy="38" r="2.8" fill="#3A3248"/>
+      <circle cx="48" cy="38" r="2.8" fill="#3A3248"/>
+      <path d="M34 46 Q39 51 44 46" stroke="#3A3248" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Counter Table -->
+    <rect x="16" y="200" width="428" height="106" rx="18" fill="#FFFDF7" stroke="#3A3248" stroke-width="3.5"/>
+    <rect x="10" y="190" width="440" height="22" rx="10" fill="#F4CFA0" stroke="#3A3248" stroke-width="3.5"/>
+    <!-- Decorative Heart Sign on Counter Front -->
+    <rect x="148" y="226" width="164" height="58" rx="14" fill="#FFF0F3" stroke="#FFB5A7" stroke-width="3" stroke-dasharray="6 5"/>
+    <path d="M230 268 C230 268 212 256 212 246 C212 240 217 236 222 236 C226 236 229 238 230 241 C231 238 234 236 238 236 C243 236 248 240 248 246 C248 256 230 268 230 268Z" fill="#F28482"/>
+    <!-- Items on Counter: Tote Bag, Succulents, Cookie Jar -->
+    <!-- Potted Succulents -->
+    <path d="M58 164 H88 L84 190 H62 Z" fill="#FFB5A7" stroke="#3A3248" stroke-width="2.8"/>
+    <circle cx="73" cy="154" r="14" fill="#7EC8AC" stroke="#3A3248" stroke-width="2.5"/>
+    <path d="M104 168 H130 L127 190 H107 Z" fill="#FFE69A" stroke="#3A3248" stroke-width="2.8"/>
+    <circle cx="117" cy="159" r="12" fill="#9ED6C3" stroke="#3A3248" stroke-width="2.5"/>
+    <!-- Handmade Tote Bag -->
+    <path d="M206 146 Q220 124 234 146" stroke="#3A3248" stroke-width="3" fill="none"/>
+    <rect x="196" y="144" width="48" height="46" rx="8" fill="#FFFBE8" stroke="#3A3248" stroke-width="3"/>
+    <circle cx="220" cy="167" r="10" fill="#FFB5A7"/>
+    <!-- Cookie Jar -->
+    <rect x="336" y="142" width="46" height="48" rx="14" fill="#DBF0FF" stroke="#3A3248" stroke-width="3"/>
+    <rect x="342" y="134" width="34" height="10" rx="5" fill="#F28482" stroke="#3A3248" stroke-width="2.5"/>
+    <circle cx="352" cy="174" r="8" fill="#F4B860"/>
+    <circle cx="366" cy="176" r="8" fill="#E8A44E"/>
+    <circle cx="359" cy="162" r="8" fill="#F4B860"/>
+  </g>
+  <!-- Cute Floating Hearts -->
+  <path d="M124 238 C124 230 112 227 109 235 C106 227 94 230 94 238 C94 248 109 257 109 257 C109 257 124 248 124 238Z" fill="#FFB5A7"/>
+  <path d="M708 214 C708 206 696 203 693 211 C690 203 678 206 678 214 C678 224 693 233 693 233 C693 233 708 224 708 214Z" fill="#D8CCF0"/>
+</svg>

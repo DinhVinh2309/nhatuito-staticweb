@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFF6EC"/>
+  <!-- Soft Sky & Confetti -->
+  <circle cx="140" cy="110" r="10" fill="#FFB5A7"/>
+  <circle cx="235" cy="76" r="8" fill="#B8E0D2"/>
+  <circle cx="575" cy="84" r="9" fill="#D8CCF0"/>
+  <circle cx="670" cy="130" r="11" fill="#FFE69A"/>
+  <rect x="190" y="138" width="16" height="8" rx="4" transform="rotate(24 190 138)" fill="#BDE0FE"/>
+  <rect x="610" y="156" width="16" height="8" rx="4" transform="rotate(-22 610 156)" fill="#F28482"/>
+  <rect x="405" y="64" width="14" height="8" rx="4" transform="rotate(14 405 64)" fill="#FFB5A7"/>
+  <!-- Balloons -->
+  <g>
+    <line x1="125" y1="220" x2="145" y2="335" stroke="#9389A2" stroke-width="2"/>
+    <ellipse cx="122" cy="195" rx="26" ry="32" fill="#FFB5A7" stroke="#3A3248" stroke-width="3"/>
+    <line x1="170" y1="242" x2="160" y2="345" stroke="#9389A2" stroke-width="2"/>
+    <ellipse cx="170" cy="218" rx="24" ry="30" fill="#FFE69A" stroke="#3A3248" stroke-width="3"/>
+    <line x1="675" y1="215" x2="655" y2="335" stroke="#9389A2" stroke-width="2"/>
+    <ellipse cx="678" cy="190" rx="26" ry="32" fill="#B8E0D2" stroke="#3A3248" stroke-width="3"/>
+    <line x1="630" y1="240" x2="640" y2="345" stroke="#9389A2" stroke-width="2"/>
+    <ellipse cx="630" cy="215" rx="24" ry="30" fill="#D8CCF0" stroke="#3A3248" stroke-width="3"/>
+  </g>
+  <!-- Cozy Pastel Community House -->
+  <g transform="translate(245, 118)">
+    <rect x="38" y="116" width="234" height="196" rx="22" fill="#FFFDF7" stroke="#3A3248" stroke-width="4"/>
+    <path d="M12 132 L155 24 L298 132 Z" fill="#FFB5A7" stroke="#3A3248" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Heart Window on Attic -->
+    <path d="M155 104 C155 104 137 92 137 82 C137 76 142 72 147 72 C151 72 154 74 155 77 C156 74 159 72 163 72 C168 72 173 76 173 82 C173 92 155 104 155 104Z" fill="#FFFDF7" stroke="#3A3248" stroke-width="2.5"/>
+    <!-- Door & Windows -->
+    <rect x="125" y="216" width="60" height="96" rx="30" fill="#FFE69A" stroke="#3A3248" stroke-width="3.5"/>
+    <circle cx="171" cy="264" r="4.5" fill="#3A3248"/>
+    <rect x="64" y="168" width="44" height="44" rx="12" fill="#DBF0FF" stroke="#3A3248" stroke-width="3"/>
+    <rect x="202" y="168" width="44" height="44" rx="12" fill="#DBF0FF" stroke="#3A3248" stroke-width="3"/>
+  </g>
+  <!-- Meadow Ground -->
+  <path d="M0 430 Q260 398 540 432 T800 416 L800 600 L0 600 Z" fill="#C9EAD9"/>
+  <!-- 4 Happy Volunteers Raising Hands -->
+  <g transform="translate(175, 360)">
+    <rect x="14" y="72" width="48" height="64" rx="20" fill="#FFB5A7" stroke="#3A3248" stroke-width="3.2"/>
+    <circle cx="38" cy="42" r="27" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.2"/>
+    <path d="M12 40 C14 14 62 14 64 40 C52 30 24 30 12 40Z" fill="#4A3F5C"/>
+    <circle cx="29" cy="44" r="2.8" fill="#3A3248"/>
+    <circle cx="47" cy="44" r="2.8" fill="#3A3248"/>
+    <path d="M33 52 Q38 58 43 52" stroke="#3A3248" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(298, 352)">
+    <rect x="14" y="74" width="52" height="68" rx="22" fill="#FFE69A" stroke="#3A3248" stroke-width="3.2"/>
+    <circle cx="40" cy="44" r="29" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.2"/>
+    <path d="M12 42 C14 14 66 14 68 42 C56 32 24 32 12 42Z" fill="#4A3F5C"/>
+    <circle cx="30" cy="46" r="2.8" fill="#3A3248"/>
+    <circle cx="50" cy="46" r="2.8" fill="#3A3248"/>
+    <path d="M35 54 Q40 60 45 54" stroke="#3A3248" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(424, 352)">
+    <rect x="14" y="74" width="52" height="68" rx="22" fill="#BDE0FE" stroke="#3A3248" stroke-width="3.2"/>
+    <circle cx="40" cy="44" r="29" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.2"/>
+    <path d="M12 42 C14 14 66 14 68 42 C56 32 24 32 12 42Z" fill="#4A3F5C"/>
+    <circle cx="30" cy="46" r="2.8" fill="#3A3248"/>
+    <circle cx="50" cy="46" r="2.8" fill="#3A3248"/>
+    <path d="M35 54 Q40 60 45 54" stroke="#3A3248" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(548, 360)">
+    <rect x="14" y="72" width="48" height="64" rx="20" fill="#D8CCF0" stroke="#3A3248" stroke-width="3.2"/>
+    <circle cx="38" cy="42" r="27" fill="#FFE3D3" stroke="#3A3248" stroke-width="3.2"/>
+    <path d="M12 40 C14 14 62 14 64 40 C52 30 24 30 12 40Z" fill="#4A3F5C"/>
+    <circle cx="29" cy="44" r="2.8" fill="#3A3248"/>
+    <circle cx="47" cy="44" r="2.8" fill="#3A3248"/>
+    <path d="M33 52 Q38 58 43 52" stroke="#3A3248" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>
