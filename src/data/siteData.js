@@ -177,7 +177,7 @@ export const UPCOMING_EVENTS = [
     status: 'soon',
     statusLabel: 'Dự kiến',
     time: '14:00 – 20:30',
-    location: 'Tiệm Trà Nắng Nhỏ, Quận 3',
+    location: 'Nhà văn hóa Khu phố',
     slots: '30 trại sinh',
     progress: 35,
     description:

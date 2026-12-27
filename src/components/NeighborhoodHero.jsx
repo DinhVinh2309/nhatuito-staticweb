@@ -542,7 +542,7 @@ export default function NeighborhoodHero({ isDark = false }) {
                 fontSize="11"
                 letterSpacing="1.8"
               >
-                NHÀ TỤI TỚ
+                XUÂN ĐINH MÙI 2027
               </text>
               {[28, 52, 128, 152].map((bx, i) => (
                 <circle
