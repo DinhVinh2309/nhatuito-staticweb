@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import {
-  LuBookOpen,
   LuCalendar,
   LuCamera,
   LuCheck,
@@ -15,13 +14,14 @@ import {
   LuLeaf,
   LuMapPin,
   LuNewspaper,
-  LuPalette,
-  LuShirt,
   LuSmile,
   LuSparkles,
   LuSprout,
   LuStar,
+  LuStore,
+  LuTent,
   LuUsers,
+  LuUtensils,
   LuZoomIn
 } from 'react-icons/lu';
 import NeighborhoodHero from '../components/NeighborhoodHero';
@@ -38,11 +38,11 @@ import {
 } from '../data/siteData';
 
 const PROJECT_ICON_MAP = {
-  book: LuBookOpen,
-  shirt: LuShirt,
-  sparkles: LuSparkles,
-  leaf: LuLeaf,
-  palette: LuPalette
+  utensils: LuUtensils,
+  flower: LuFlower2,
+  sprout: LuSprout,
+  tent: LuTent,
+  store: LuStore
 };
 
 const STAT_ICON_MAP = {

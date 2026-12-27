@@ -10,7 +10,7 @@ export const SITE_INFO = {
   subName: 'Từ trái tim đến trái tim',
   tagline: 'Xây nhiệt huyết - Dựng tuổi trẻ - Kết ý chí - Nối vòng tay',
   domain: 'https://nhatuito.io.vn',
-  email: 'nhatuito0@gmail.com',
+  email: 'nhatuito@gmail.com',
   location: 'Phường An Hội Tây, TP. Hồ Chí Minh',
   social: {
     facebook: 'https://web.facebook.com/nhatuito',
@@ -19,11 +19,11 @@ export const SITE_INFO = {
 };
 
 export const PROJECT_BADGES = [
-  { name: 'Bữa Ăn Yêu Thương', iconKey: 'book' },
-  { name: 'Tết Cùng Nhà Tụi Tớ', iconKey: 'shirt' },
-  { name: 'Gieo Mầm Xuân', iconKey: 'sparkles' },
-  { name: 'Hội Trại Tiếp Bước', iconKey: 'leaf' },
-  { name: 'Hội Chợ Hè', iconKey: 'palette' }
+  { name: 'Bữa Ăn Yêu Thương', iconKey: 'utensils' },
+  { name: 'Tết Cùng Nhà Tụi Tớ', iconKey: 'flower' },
+  { name: 'Gieo Mầm Xuân', iconKey: 'sprout' },
+  { name: 'Hội Trại Tiếp Bước', iconKey: 'tent' },
+  { name: 'Hội Chợ Hè', iconKey: 'store' }
 ];
 
 export const ABOUT_HIGHLIGHTS = [

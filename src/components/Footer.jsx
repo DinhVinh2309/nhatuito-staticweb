@@ -1,6 +1,6 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { FaFacebookF, FaInstagram, FaTiktok } from 'react-icons/fa6';
-import { LuClock, LuGlobe, LuHeart, LuMail, LuMapPin } from 'react-icons/lu';
+import { FaFacebookF, FaInstagram } from 'react-icons/fa6';
+import { LuGlobe, LuHeart, LuMail, LuMapPin } from 'react-icons/lu';
 import { SITE_INFO } from '../data/siteData';
 
 export default function Footer() {
@@ -72,16 +72,13 @@ export default function Footer() {
                   <LuGlobe size={15} /> nhatuito.io.vn
                 </a>
               </li>
-              <li>
-                <span className="inline-icon" style={{ color: 'var(--ink-soft)', fontSize: '0.94rem' }}>
-                  <LuMapPin size={15} /> {SITE_INFO.location}
-                </span>
-              </li>
-              <li>
-                <span className="inline-icon" style={{ color: 'var(--ink-soft)', fontSize: '0.94rem' }}>
-                  <LuClock size={15} /> {SITE_INFO.schedule}
-                </span>
-              </li>
+              {SITE_INFO.location && (
+                <li>
+                  <span className="inline-icon" style={{ color: 'var(--ink-soft)', fontSize: '0.94rem' }}>
+                    <LuMapPin size={15} /> {SITE_INFO.location}
+                  </span>
+                </li>
+              )}
             </ul>
           </div>
         </div>
