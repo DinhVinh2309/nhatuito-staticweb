@@ -12,6 +12,7 @@ Toàn bộ dữ liệu bài tin tức, hình tập thể, hoạt động sắp t
 ```js
 {
   slug: 'ten-bai-viet-khong-dau-2026',
+  facebookUrl: 'https://web.facebook.com/nhatuito/posts/...', // link bài viết Facebook cụ thể
   title: 'Tiêu đề đầy đủ của bài viết',
   shortTitle: 'Tiêu đề gọn cho thẻ nổi bật',
   category: 'Thiện nguyện', // 'Thiện nguyện' | 'Gây quỹ' | 'Góc sẻ chia' | 'Sự kiện'

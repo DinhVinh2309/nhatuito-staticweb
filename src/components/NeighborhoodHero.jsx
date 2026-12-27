@@ -1,9 +1,48 @@
-import { Link } from 'react-router-dom';
+import { SITE_INFO } from '../data/siteData';
 
-export default function NeighborhoodHero() {
+export default function NeighborhoodHero({ isDark = false }) {
   const scrollToAbout = () => {
     document.getElementById('gioi-thieu')?.scrollIntoView({ behavior: 'smooth' });
   };
+
+  // Twilight / Dusk colors for the neighborhood illustration when dark mode is active
+  const c = isDark
+    ? {
+        cloud: '#3E375C',
+        cloudOp1: 0.72,
+        cloudOp2: 0.56,
+        silhouette: '#312A4A',
+        house1Wall: '#B57B74',
+        house2Wall: '#9A8E9E',
+        house3Wall: '#C7BFD4',
+        house4Wall: '#A6726D',
+        roofDark: '#36324B',
+        sidewalk: '#47405C',
+        curb: '#3A344D',
+        road: '#363248',
+        lawnTop: '#567B72',
+        lawnBot: '#466962',
+        headlightOp: 0.85,
+        lampRadius: 38
+      }
+    : {
+        cloud: '#FFFFFF',
+        cloudOp1: 0.8,
+        cloudOp2: 0.68,
+        silhouette: '#E2E9F2',
+        house1Wall: '#E8A89B',
+        house2Wall: '#F5EBDC',
+        house3Wall: '#FFFDF9',
+        house4Wall: '#D99A90',
+        roofDark: '#5D5A6E',
+        sidewalk: '#EFE7DF',
+        curb: '#DCD3CB',
+        road: '#C7D0DA',
+        lawnTop: '#CBE8DA',
+        lawnBot: '#B8DEC9',
+        headlightOp: 0.68,
+        lampRadius: 26
+      };
 
   return (
     <section className="neighborhood-hero" aria-label="Khu phố và lễ hội Nhà Tụi Tớ">
@@ -21,9 +60,14 @@ export default function NeighborhoodHero() {
               Nhà Tụi Tớ là mái nhà nhỏ của những bạn trẻ năng động, cùng nhau mang sách mới, áo ấm và tiếng cười ấm áp đến với các em nhỏ khắp mọi miền.
             </p>
             <div className="hero-centered-actions">
-              <Link to="/tin-tuc" className="btn btn-coral">
+              <a
+                href={SITE_INFO.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-coral"
+              >
                 Khám phá hoạt động
-              </Link>
+              </a>
               <button type="button" className="btn btn-outline" onClick={scrollToAbout}>
                 Về tụi tớ
               </button>
@@ -42,45 +86,70 @@ export default function NeighborhoodHero() {
         >
           <defs>
             <linearGradient id="headlightRight" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#FFE69A" stopOpacity="0.68" />
+              <stop offset="0%" stopColor="#FFE69A" stopOpacity={c.headlightOp} />
               <stop offset="100%" stopColor="#FFE69A" stopOpacity="0" />
             </linearGradient>
             <linearGradient id="headlightLeft" x1="1" y1="0" x2="0" y2="0">
-              <stop offset="0%" stopColor="#FFE69A" stopOpacity="0.68" />
+              <stop offset="0%" stopColor="#FFE69A" stopOpacity={c.headlightOp} />
               <stop offset="100%" stopColor="#FFE69A" stopOpacity="0" />
             </linearGradient>
             <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#FFE69A" stopOpacity="0.82" />
-              <stop offset="65%" stopColor="#FFE69A" stopOpacity="0.24" />
+              <stop offset="0%" stopColor="#FFE69A" stopOpacity={isDark ? '0.95' : '0.82'} />
+              <stop offset="60%" stopColor="#FFE69A" stopOpacity={isDark ? '0.38' : '0.24'} />
               <stop offset="100%" stopColor="#FFE69A" stopOpacity="0" />
             </radialGradient>
             <linearGradient id="windowWarm" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#FFF7DA" />
-              <stop offset="100%" stopColor="#FDECB2" />
+              <stop offset="0%" stopColor={isDark ? '#FFEAA8' : '#FFF7DA'} />
+              <stop offset="100%" stopColor={isDark ? '#F9D67A' : '#FDECB2'} />
             </linearGradient>
             <linearGradient id="parkLawn" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#CBE8DA" />
-              <stop offset="100%" stopColor="#B8DEC9" />
+              <stop offset="0%" stopColor={c.lawnTop} />
+              <stop offset="100%" stopColor={c.lawnBot} />
             </linearGradient>
           </defs>
 
+          {/* Twinkling Twilight Stars & Pastel Crescent Moon (Dark/Twilight Mode Only) */}
+          {isDark && (
+            <g>
+              <g transform="translate(1248, 34)">
+                <circle cx="0" cy="0" r="26" fill="#FFE69A" opacity="0.14" />
+                <path
+                  d="M8 -14 A15 15 0 1 0 14 10 A12 12 0 1 1 8 -14 Z"
+                  fill="#FFE69A"
+                />
+              </g>
+              {[
+                { x: 112, y: 24, r: 2.2, cls: 'fairy-twinkle' },
+                { x: 230, y: 42, r: 1.8, cls: 'fairy-twinkle-alt' },
+                { x: 420, y: 18, r: 2.1, cls: 'fairy-twinkle' },
+                { x: 560, y: 36, r: 1.7, cls: 'fairy-twinkle-alt' },
+                { x: 740, y: 20, r: 2.3, cls: 'fairy-twinkle' },
+                { x: 960, y: 28, r: 1.9, cls: 'fairy-twinkle-alt' },
+                { x: 1110, y: 18, r: 2.2, cls: 'fairy-twinkle' },
+                { x: 1356, y: 46, r: 1.8, cls: 'fairy-twinkle-alt' }
+              ].map((s, idx) => (
+                <circle key={idx} className={s.cls} cx={s.x} cy={s.y} r={s.r} fill="#FFF2C2" />
+              ))}
+            </g>
+          )}
+
           {/* Soft Drifting Clouds */}
           <g transform="translate(0, 6)">
-            <g className="cloud-drift-1" fill="#FFFFFF" opacity="0.8">
+            <g className="cloud-drift-1" fill={c.cloud} opacity={c.cloudOp1}>
               <ellipse cx="0" cy="18" rx="48" ry="15" />
               <ellipse cx="30" cy="11" rx="34" ry="15" />
               <ellipse cx="-24" cy="20" rx="26" ry="12" />
             </g>
           </g>
           <g transform="translate(0, 30)">
-            <g className="cloud-drift-2" fill="#FFFFFF" opacity="0.68">
+            <g className="cloud-drift-2" fill={c.cloud} opacity={c.cloudOp2}>
               <ellipse cx="0" cy="16" rx="56" ry="16" />
               <ellipse cx="38" cy="10" rx="36" ry="14" />
             </g>
           </g>
 
           {/* Subtle Background City Silhouettes */}
-          <g fill="#E2E9F2" opacity="0.62">
+          <g fill={c.silhouette} opacity="0.68">
             <rect x="40" y="64" width="96" height="190" rx="4" />
             <rect x="248" y="42" width="108" height="212" rx="4" />
             <rect x="652" y="58" width="110" height="196" rx="4" />
@@ -98,8 +167,8 @@ export default function NeighborhoodHero() {
             <rect x="104" y="-12" width="18" height="24" rx="2" fill="#9A8DA6" />
             <circle className="smoke-puff" cx="113" cy="-18" r="5" fill="#FFFFFF" />
             <circle className="smoke-puff-2" cx="118" cy="-22" r="4" fill="#FFFFFF" />
-            <rect x="8" y="34" width="184" height="162" fill="#E8A89B" />
-            <polygon points="0,36 18,4 182,4 200,36" fill="#5D5A6E" />
+            <rect x="8" y="34" width="184" height="162" fill={c.house1Wall} />
+            <polygon points="0,36 18,4 182,4 200,36" fill={c.roofDark} />
             {[28, 82, 136].map((wx) => (
               <g key={wx} transform={`translate(${wx}, 52)`}>
                 <rect width="34" height="38" rx="3" fill="url(#windowWarm)" />
@@ -119,8 +188,8 @@ export default function NeighborhoodHero() {
 
           {/* House 2 (x: 196..348): Tall Almond-Cream Townhouse */}
           <g transform="translate(196, 46)">
-            <rect x="6" y="34" width="140" height="200" fill="#F5EBDC" />
-            <polygon points="0,36 76,2 152,36" fill="#56596C" />
+            <rect x="6" y="34" width="140" height="200" fill={c.house2Wall} />
+            <polygon points="0,36 76,2 152,36" fill={c.roofDark} />
             {[24, 92].map((wx) => (
               <g key={wx} transform={`translate(${wx}, 52)`}>
                 <path d="M0 16 A17 17 0 0 1 34 16 V42 H0 Z" fill="url(#windowWarm)" />
@@ -145,8 +214,8 @@ export default function NeighborhoodHero() {
 
           {/* House 3 (x: 348..602): Cozy Pastel Corner Shopfront (NO text on sign!) */}
           <g transform="translate(348, 68)">
-            <rect x="6" y="34" width="242" height="178" fill="#FFFDF9" />
-            <polygon points="0,36 16,10 238,10 254,36" fill="#58596C" />
+            <rect x="6" y="34" width="242" height="178" fill={c.house3Wall} />
+            <polygon points="0,36 16,10 238,10 254,36" fill={c.roofDark} />
             <polygon points="90,36 127,6 164,36" fill="#E89D96" />
             <path d="M117 36 A10 10 0 0 1 137 36 Z" fill="#FFF3C4" />
             {[36, 109, 182].map((wx) => (
@@ -430,8 +499,8 @@ export default function NeighborhoodHero() {
               ============================================================== */}
           <g transform="translate(1192, 84)">
             <rect x="148" y="-12" width="18" height="22" rx="2" fill="#9A8DA6" />
-            <rect x="4" y="34" width="240" height="162" fill="#D99A90" />
-            <polygon points="0,36 18,4 232,4 248,36" fill="#585A6E" />
+            <rect x="4" y="34" width="240" height="162" fill={c.house4Wall} />
+            <polygon points="0,36 18,4 232,4 248,36" fill={c.roofDark} />
             {[36, 108, 180].map((wx, idx) => (
               <g key={wx} transform={`translate(${wx}, 52)`}>
                 {idx === 1 ? (
@@ -471,7 +540,7 @@ export default function NeighborhoodHero() {
 
           {[348, 789, 1005].map((lx) => (
             <g key={lx} transform={`translate(${lx}, 216)`}>
-              <circle cx="0" cy="4" r="26" fill="url(#lampGlow)" />
+              <circle cx="0" cy="4" r={c.lampRadius} fill="url(#lampGlow)" />
               <rect x="-2.5" y="8" width="5" height="56" rx="2" fill="#8E8799" />
               <circle cx="0" cy="4" r="7" fill="#FFF5C8" />
             </g>
@@ -481,8 +550,8 @@ export default function NeighborhoodHero() {
               SIDEWALK & WALKING PEOPLE WITH ARTICULATED SWINGING LEGS!
               (NO vertical bounce, genuine alternating leg stride!)
               ============================================================== */}
-          <rect x="0" y="276" width="1440" height="20" fill="#EFE7DF" />
-          <rect x="0" y="294" width="1440" height="4" fill="#DCD3CB" />
+          <rect x="0" y="276" width="1440" height="20" fill={c.sidewalk} />
+          <rect x="0" y="294" width="1440" height="4" fill={c.curb} />
 
           {/* Walker 1 (Walking Right — Articulated Striding Legs) */}
           <g transform="translate(0, 251)">
@@ -542,8 +611,8 @@ export default function NeighborhoodHero() {
               - Lower lane -> Left to Right
               - NO text on delivery van, NO vertical bouncing!
               ============================================================== */}
-          <rect x="0" y="298" width="1440" height="50" fill="#C7D0DA" />
-          <line x1="0" y1="323" x2="1440" y2="323" stroke="#FFFFFF" strokeWidth="2.4" strokeDasharray="24 20" opacity="0.9" />
+          <rect x="0" y="298" width="1440" height="50" fill={c.road} />
+          <line x1="0" y1="323" x2="1440" y2="323" stroke="#FFFFFF" strokeWidth="2.4" strokeDasharray="24 20" opacity={isDark ? '0.65' : '0.9'} />
 
           {/* UPPER LANE (Driving Left): Slate-Teal Sedan */}
           <g transform="translate(0, 279)">

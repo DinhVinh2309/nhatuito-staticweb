@@ -63,6 +63,136 @@
 }
 
 /* ==========================================================================
+   Twilight / Pastel Dark Mode Palette (Solid Pastel — Zero Gradients)
+   ========================================================================== */
+[data-theme='dark'] {
+  --bg-page: #1F1B2C;
+  --bg-warm: #262136;
+  --bg-cream: #2B253D;
+  --bg-blush: #352738;
+  --bg-mint: #213034;
+  --bg-lavender: #2C2642;
+  --surface: #2A243B;
+
+  --pastel-sky: #7EB6D9;
+  --pastel-sky-ink: #172B3F;
+  --pastel-coral: #DF8E8C;
+  --pastel-coral-cta: #E87A77;
+  --pastel-coral-dark: #F49794;
+  --pastel-coral-ink: #3B1719;
+  --pastel-butter: #E5C56F;
+  --pastel-butter-cta: #E8C364;
+  --pastel-butter-ink: #3A2908;
+  --pastel-mint: #34544C;
+  --pastel-mint-deep: #8CD8BE;
+  --pastel-lavender: #3E355B;
+  --pastel-lavender-deep: #C9BAFA;
+
+  --ink: #F7F2EB;
+  --ink-soft: #CFC6DB;
+  --ink-muted: #9D93AE;
+  --border-soft: #3B3350;
+  --border-strong: #4F456B;
+
+  --shadow-xs: 0 4px 12px rgba(10, 7, 18, 0.25);
+  --shadow-sm: 0 10px 26px rgba(10, 7, 18, 0.32);
+  --shadow-md: 0 16px 38px rgba(10, 7, 18, 0.42);
+  --shadow-lg: 0 24px 56px rgba(10, 7, 18, 0.52);
+}
+
+[data-theme='dark'] .site-header {
+  background: rgba(31, 27, 44, 0.92);
+}
+
+[data-theme='dark'] .site-header.scrolled {
+  background: rgba(36, 31, 52, 0.97);
+}
+
+[data-theme='dark'] .mobile-nav {
+  background: rgba(31, 27, 44, 0.98);
+}
+
+[data-theme='dark'] .brand-icon {
+  background: transparent;
+}
+
+[data-theme='dark'] .neighborhood-hero {
+  background: #25203A;
+}
+
+[data-theme='dark'] .hero-pill-kicker {
+  background: #2B423D;
+  color: #AEEAD4;
+}
+
+[data-theme='dark'] .btn-outline {
+  background: #322B47;
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+[data-theme='dark'] .btn-outline:hover {
+  background: #3D3556;
+  border-color: var(--pastel-coral);
+}
+
+[data-theme='dark'] .about-backdrop-shape {
+  background: #2D354D;
+}
+
+[data-theme='dark'] .progress-track {
+  background: #3B3350;
+}
+
+[data-theme='dark'] .stat-card[data-theme='peach'] { background: #342735; border-color: #543B46; }
+[data-theme='dark'] .stat-card[data-theme='butter'] { background: #342E28; border-color: #544A34; }
+[data-theme='dark'] .stat-card[data-theme='mint'] { background: #233336; border-color: #355052; }
+[data-theme='dark'] .stat-card[data-theme='lavender'] { background: #2F2845; border-color: #493D6B; }
+
+[data-theme='dark'] .stat-icon-wrap {
+  background: #3B3352;
+  color: #F6A6A4;
+}
+
+[data-theme='dark'] .color-card-date {
+  background: rgba(36, 31, 52, 0.92);
+  color: var(--ink);
+}
+
+[data-theme='dark'] .polaroid-zoom-hint {
+  background: rgba(42, 36, 59, 0.94);
+  color: var(--ink);
+}
+
+[data-theme='dark'] .pill-peach { background: #4A2D35; color: #FBC4BE; }
+[data-theme='dark'] .pill-mint { background: #23423C; color: #AEEAD4; }
+[data-theme='dark'] .pill-butter { background: #473C23; color: #FCE194; }
+[data-theme='dark'] .pill-lavender { background: #3A2F59; color: #D7C8FA; }
+[data-theme='dark'] .pill-sky { background: #243C52; color: #B4E0FC; }
+
+[data-theme='dark'] .event-date-box.theme-peach { background: #4A2D35; color: #FBC4BE; }
+[data-theme='dark'] .event-date-box.theme-mint { background: #23423C; color: #AEEAD4; }
+[data-theme='dark'] .event-date-box.theme-butter { background: #473C23; color: #FCE194; }
+[data-theme='dark'] .event-date-box.theme-lavender { background: #3A2F59; color: #D7C8FA; }
+
+[data-theme='dark'] .status-open { background: #214038; color: #9CE6CB; }
+[data-theme='dark'] .status-soon { background: #473B22; color: #FCE194; }
+
+[data-theme='dark'] .cta-banner {
+  background: #312945;
+  border-color: #4B3F69;
+}
+
+[data-theme='dark'] .social-pill:hover {
+  background: #3E3456;
+}
+
+[data-theme='dark'] .toast {
+  background: #F7F2EB;
+  color: #1F1B2C;
+}
+
+/* ==========================================================================
    Reset & Base
    ========================================================================== */
 *,
@@ -219,18 +349,23 @@ p {
 }
 
 .brand-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-  background: #FDE5DC;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+  overflow: hidden;
   display: grid;
   place-items: center;
-  box-shadow: 0 4px 12px rgba(236, 125, 122, 0.16);
+  flex-shrink: 0;
 }
 
 .brand-icon img {
-  width: 30px;
-  height: 30px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.18);
+  display: block;
 }
 
 .brand-sub {
@@ -295,8 +430,14 @@ p {
   transform: scale(1.06);
 }
 
-.menu-toggle {
+.mobile-header-controls {
   display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-toggle {
+  display: flex;
   width: 42px;
   height: 42px;
   border-radius: 12px;
@@ -2208,7 +2349,7 @@ p {
     display: none;
   }
 
-  .menu-toggle {
+  .mobile-header-controls {
     display: flex;
   }
 

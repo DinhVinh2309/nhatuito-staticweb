@@ -3,17 +3,19 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   LuCalendar,
   LuCamera,
+  LuExternalLink,
   LuHeart,
   LuHouse,
   LuMenu,
+  LuMoon,
   LuNewspaper,
-  LuSearch,
   LuSparkles,
+  LuSun,
   LuX
 } from 'react-icons/lu';
 import { SITE_INFO } from '../data/siteData';
 
-export default function Header({ onOpenRegister }) {
+export default function Header({ isDark, onToggleTheme }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
@@ -44,7 +46,6 @@ export default function Header({ onOpenRegister }) {
   };
 
   const isHome = location.pathname === '/';
-  const isNews = location.pathname.startsWith('/tin-tuc') || location.pathname.startsWith('/bai-viet');
 
   return (
     <>
@@ -52,7 +53,7 @@ export default function Header({ onOpenRegister }) {
         <div className="container header-inner">
           <Link to="/" className="brand" aria-label="Trang chủ Nhà Tụi Tớ">
             <span className="brand-icon">
-              <img src="/favicon.svg" alt="" width="30" height="30" />
+              <img src="/images/logo.png" alt="Logo Nhà Tụi Tớ" width="42" height="42" />
             </span>
             <span>
               {SITE_INFO.name}
@@ -88,35 +89,49 @@ export default function Header({ onOpenRegister }) {
                 </a>
               </li>
               <li>
-                <Link to="/tin-tuc" className={isNews ? 'active' : ''}>
-                  Tin tức
-                </Link>
+                <a
+                  href={SITE_INFO.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-icon"
+                >
+                  Tin tức <LuExternalLink size={13} />
+                </a>
               </li>
             </ul>
           </nav>
 
           <div className="header-actions">
-            <Link to="/tin-tuc" className="header-icon-link" aria-label="Tìm kiếm tin tức">
-              <LuSearch size={18} />
-            </Link>
             <button
               type="button"
-              className="btn btn-coral btn-sm"
-              onClick={() => onOpenRegister('')}
+              className="header-icon-link"
+              onClick={onToggleTheme}
+              aria-label={isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối hoàng hôn'}
+              title={isDark ? 'Chế độ ban ngày' : 'Chế độ hoàng hôn / tối'}
             >
-              <LuHeart size={15} /> Tham gia ngay
+              {isDark ? <LuSun size={18} /> : <LuMoon size={18} />}
             </button>
           </div>
 
-          <button
-            type="button"
-            className="menu-toggle"
-            aria-label={mobileOpen ? 'Đóng menu' : 'Mở menu điều hướng'}
-            aria-expanded={mobileOpen}
-            onClick={() => setMobileOpen((prev) => !prev)}
-          >
-            {mobileOpen ? <LuX size={20} /> : <LuMenu size={20} />}
-          </button>
+          <div className="mobile-header-controls">
+            <button
+              type="button"
+              className="header-icon-link"
+              onClick={onToggleTheme}
+              aria-label={isDark ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối hoàng hôn'}
+            >
+              {isDark ? <LuSun size={18} /> : <LuMoon size={18} />}
+            </button>
+            <button
+              type="button"
+              className="menu-toggle"
+              aria-label={mobileOpen ? 'Đóng menu' : 'Mở menu điều hướng'}
+              aria-expanded={mobileOpen}
+              onClick={() => setMobileOpen((prev) => !prev)}
+            >
+              {mobileOpen ? <LuX size={20} /> : <LuMenu size={20} />}
+            </button>
+          </div>
         </div>
       </header>
 
@@ -149,9 +164,13 @@ export default function Header({ onOpenRegister }) {
               </a>
             </li>
             <li>
-              <Link to="/tin-tuc" className={isNews ? 'active' : ''}>
-                <LuNewspaper size={18} /> Tin tức
-              </Link>
+              <a
+                href={SITE_INFO.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <LuNewspaper size={18} /> Tin tức (Facebook)
+              </a>
             </li>
           </ul>
         </nav>

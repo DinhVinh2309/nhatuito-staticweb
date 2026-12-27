@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import {
-  LuArrowRight,
   LuBookOpen,
   LuCalendar,
   LuCamera,
   LuCheck,
   LuClock,
+  LuExternalLink,
   LuFlower2,
   LuGift,
   LuHeart,
@@ -33,6 +32,7 @@ import {
   GROUP_PHOTOS,
   NEWS_POSTS,
   PROJECT_BADGES,
+  SITE_INFO,
   STATS,
   UPCOMING_EVENTS
 } from '../data/siteData';
@@ -52,11 +52,11 @@ const STAT_ICON_MAP = {
   home: LuHouse
 };
 
-export default function HomePage({ onOpenRegister }) {
+export default function HomePage({ isDark }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   useEffect(() => {
-    document.title = 'Nhà Tụi Tớ — Tổ chức Công tác Xã hội | Gom nắng nhỏ, gửi yêu thương to';
+    document.title = 'Nhà Tụi Tớ - Tổ chức Công tác Xã hội | Đoàn kết - Đồng sức - Đồng lòng';
   }, []);
 
   const featuredPosts = NEWS_POSTS.filter((p) => p.featured).slice(0, 3);
@@ -64,12 +64,12 @@ export default function HomePage({ onOpenRegister }) {
   return (
     <div className="page-enter">
       {/* 1. HERO: Flat-Vector Animated Pastel Neighborhood & Festival Plaza */}
-      <NeighborhoodHero />
+      <NeighborhoodHero isDark={isDark} />
 
       {/* 2. PROJECT PILLARS STRIP */}
       <div className="pillars-strip">
         <div className="container pillars-inner">
-          <span className="pillars-label">Các dự án thường niên</span>
+          <span className="pillars-label">Các hoạt động thường niên</span>
           <div className="pillars-list">
             {PROJECT_BADGES.map((project) => {
               const Icon = PROJECT_ICON_MAP[project.iconKey] || LuSparkles;
@@ -92,14 +92,14 @@ export default function HomePage({ onOpenRegister }) {
               <div className="about-backdrop-shape" aria-hidden="true" />
               <div className="about-photo-frame">
                 <img
-                  src="/images/hero-illustration.jpg"
+                  src="/images/hinhtapthe.jpg"
                   alt="Các tình nguyện viên trẻ trung của Nhà Tụi Tớ"
                   loading="lazy"
                 />
               </div>
               <div className="about-stat-badge">
-                <strong>28+</strong>
-                <span>Chiến dịch yêu thương</span>
+                <strong>20+</strong>
+                <span>Hoạt động cộng đồng</span>
               </div>
             </Reveal>
 
@@ -107,9 +107,9 @@ export default function HomePage({ onOpenRegister }) {
               <span className="kicker">
                 <LuHeart size={14} /> Về Nhà Tụi Tớ
               </span>
-              <h2>Mỗi đóng góp nhỏ bé đều tạo nên sự thay đổi dịu dàng</h2>
+              <h2>Xây nhiệt huyết - Dựng tuổi trẻ - Kết ý chí - Nối vòng tay</h2>
               <p>
-                Ra đời từ mong muốn biến những ngày cuối tuần thành hành trình ý nghĩa, <strong>Nhà Tụi Tớ</strong> kết nối sinh viên và các bạn trẻ yêu công tác xã hội để cùng thực hiện các dự án giáo dục, tặng quà thiện nguyện và xây dựng không gian vui chơi an toàn cho trẻ em.
+                <strong>Nhà Tụi Tớ</strong> ra đời với mong muốn tạo ra một “ngôi nhà nhỏ” - nơi lưu giữ, chia sẻ và lan tỏa những khoảnh khắc đẹp, hoạt động sôi nổi và câu chuyện ý nghĩa của tập thể.
               </p>
 
               <ul className="about-checklist">
@@ -124,7 +124,7 @@ export default function HomePage({ onOpenRegister }) {
               </ul>
 
               {/* Signature Campaign Progress Bar (Solid Pastel, No Gradient) */}
-              <div className="campaign-progress-card">
+              {/* <div className="campaign-progress-card">
                 <div className="progress-head">
                   <span className="inline-icon">
                     <LuShirt size={16} color="var(--pastel-coral-dark)" /> Tiến độ quỹ Áo Ấm Mùa Đông 2026
@@ -140,17 +140,9 @@ export default function HomePage({ onOpenRegister }) {
                 >
                   <div className="progress-fill" style={{ width: '82%' }} />
                 </div>
-              </div>
+              </div> */}
 
               <div className="about-actions-row">
-                <button
-                  type="button"
-                  className="btn btn-butter"
-                  onClick={() => onOpenRegister('')}
-                >
-                  Đồng hành ngay <LuArrowRight size={16} />
-                </button>
-
                 <div className="volunteer-avatars">
                   <div className="avatar-stack" aria-hidden="true">
                     <span className="avatar-dot" style={{ background: '#FDE1DC', color: '#A34542' }}>
@@ -166,7 +158,7 @@ export default function HomePage({ onOpenRegister }) {
                       <LuStar size={16} />
                     </span>
                   </div>
-                  <span>190+ Tình nguyện viên</span>
+                  <span>20+ Tình nguyện viên</span>
                 </div>
               </div>
             </Reveal>
@@ -205,38 +197,59 @@ export default function HomePage({ onOpenRegister }) {
               Cùng tụi tớ lan tỏa <span>những hoạt động nổi bật</span>
             </h2>
             <p>
-              Ba chương trình tiêu biểu mới nhất mà đại gia đình Nhà Tụi Tớ vừa cùng nhau thực hiện bằng tất cả sự nhiệt huyết.
+              Những chương trình tiêu biểu mới nhất mà đại gia đình Nhà Tụi Tớ vừa cùng nhau thực hiện bằng tất cả sự nhiệt huyết.
             </p>
           </Reveal>
 
           <div className="color-cards-grid">
-            {featuredPosts.map((post, idx) => (
-              <Reveal key={post.slug} delay={idx * 100}>
-                <article className={`color-card theme-${post.blockTheme || 'sky'}`} style={{ height: '100%' }}>
-                  <Link to={`/bai-viet/${post.slug}`} className="color-card-media" aria-label={post.title}>
-                    <img src={post.cover} alt={post.title} loading="lazy" />
-                    <span className="color-card-date inline-icon">
-                      <LuCalendar size={13} /> {post.dateDisplay}
-                    </span>
-                  </Link>
-                  <div className="color-card-body">
-                    <h3>
-                      <Link to={`/bai-viet/${post.slug}`}>{post.shortTitle || post.title}</Link>
-                    </h3>
-                    <p>{post.excerpt}</p>
-                    <Link to={`/bai-viet/${post.slug}`} className="color-card-cta">
-                      Đọc chi tiết <LuArrowRight size={15} />
-                    </Link>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
+            {featuredPosts.map((post, idx) => {
+              const postUrl = post.facebookUrl || SITE_INFO.social.facebook;
+              return (
+                <Reveal key={post.slug} delay={idx * 100}>
+                  <article className={`color-card theme-${post.blockTheme || 'sky'}`} style={{ height: '100%' }}>
+                    <a
+                      href={postUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="color-card-media"
+                      aria-label={post.title}
+                    >
+                      <img src={post.cover} alt={post.title} loading="lazy" />
+                      <span className="color-card-date inline-icon">
+                        <LuCalendar size={13} /> {post.dateDisplay}
+                      </span>
+                    </a>
+                    <div className="color-card-body">
+                      <h3>
+                        <a href={postUrl} target="_blank" rel="noopener noreferrer">
+                          {post.shortTitle || post.title}
+                        </a>
+                      </h3>
+                      <p>{post.excerpt}</p>
+                      <a
+                        href={postUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="color-card-cta"
+                      >
+                        Đọc chi tiết <LuExternalLink size={14} />
+                      </a>
+                    </div>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
 
           <div style={{ textAlign: 'center', marginTop: 38 }}>
-            <Link to="/tin-tuc" className="btn btn-outline btn-pill">
-              Xem tất cả bài hoạt động <LuArrowRight size={16} />
-            </Link>
+            <a
+              href={SITE_INFO.social.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-pill"
+            >
+              Xem thêm tin tức <LuExternalLink size={15} />
+            </a>
           </div>
         </div>
       </section>
@@ -304,7 +317,7 @@ export default function HomePage({ onOpenRegister }) {
             </span>
             <h2>Các hoạt động sắp tới</h2>
             <p>
-              Bạn muốn đồng hành cùng tụi tớ ở chuyến đi kế tiếp? Chọn chương trình phù hợp và để lại thông tin đăng ký ngay nhé!
+              Cùng theo dõi lịch các chương trình và chiến dịch sắp diễn ra của đại gia đình Nhà Tụi Tớ nhé!
             </p>
           </Reveal>
 
@@ -348,13 +361,6 @@ export default function HomePage({ onOpenRegister }) {
                         <span className="event-slots inline-icon">
                           <LuUsers size={14} /> {evt.slots}
                         </span>
-                        <button
-                          type="button"
-                          className={`btn ${isOpen ? 'btn-coral' : 'btn-outline'} btn-sm`}
-                          onClick={() => onOpenRegister(evt.title)}
-                        >
-                          {isOpen ? 'Đăng ký tham gia' : 'Nhận thông báo'} <LuArrowRight size={14} />
-                        </button>
                       </div>
                     </div>
                   </article>
@@ -375,19 +381,17 @@ export default function HomePage({ onOpenRegister }) {
               </span>
               <h2>Muốn trở thành một mảnh ghép của Nhà Tụi Tớ?</h2>
               <p>
-                Dù bạn thích chụp ảnh, vẽ vời, gói quà hay chỉ đơn giản muốn góp thêm một đôi tay và một nụ cười — Nhà Tụi Tớ luôn có một vị trí thật ấm dành cho bạn!
+                Dù bạn thích chụp ảnh, vẽ vời, gói quà hay chỉ đơn giản muốn góp thêm một đôi tay và một nụ cười - Nhà Tụi Tớ luôn có một vị trí thật ấm dành cho bạn!
               </p>
               <div className="cta-actions">
-                <button
-                  type="button"
+                <a
+                  href={SITE_INFO.social.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-coral btn-pill"
-                  onClick={() => onOpenRegister('')}
                 >
-                  <LuHeart size={15} /> Đăng ký làm tình nguyện viên
-                </button>
-                <Link to="/tin-tuc" className="btn btn-outline btn-pill">
-                  <LuNewspaper size={15} /> Ghé đọc trang Tin tức <LuArrowRight size={15} />
-                </Link>
+                  <LuNewspaper size={15} /> Ghé Fanpage Nhà Tụi Tớ <LuExternalLink size={15} />
+                </a>
               </div>
             </div>
           </Reveal>

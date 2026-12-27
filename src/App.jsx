@@ -1,12 +1,12 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import { RegisterModal } from './components/Modals';
-import { BackToTop, Toast } from './components/UiHelpers';
+import { BackToTop } from './components/UiHelpers';
 import HomePage from './pages/HomePage';
-import NewsPage from './pages/NewsPage';
-import ArticlePage from './pages/ArticlePage';
+// Tạm ẩn trang Tin tức & Chi tiết bài viết nội bộ (mở lại khi cần dùng)
+// import NewsPage from './pages/NewsPage';
+// import ArticlePage from './pages/ArticlePage';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -26,49 +26,44 @@ function ScrollManager() {
 }
 
 function AppShell() {
-  const [registerState, setRegisterState] = useState({ open: false, eventName: '' });
-  const [toastMessage, setToastMessage] = useState('');
-  const toastTimerRef = useRef(null);
+  const [theme, setTheme] = useState(() => {
+    if (typeof window === 'undefined') return 'light';
+    return localStorage.getItem('ntt-theme') === 'dark' ? 'dark' : 'light';
+  });
 
-  const showToast = useCallback((msg) => {
-    setToastMessage(msg);
-    clearTimeout(toastTimerRef.current);
-    toastTimerRef.current = setTimeout(() => setToastMessage(''), 3000);
+  useEffect(() => {
+    if (theme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    localStorage.setItem('ntt-theme', theme);
+  }, [theme]);
+
+  const toggleTheme = useCallback(() => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
   }, []);
 
-  const openRegister = useCallback((eventName = '') => {
-    setRegisterState({ open: true, eventName });
-  }, []);
-
-  const closeRegister = useCallback(() => {
-    setRegisterState((prev) => ({ ...prev, open: false }));
-  }, []);
+  const isDark = theme === 'dark';
 
   return (
     <>
       <ScrollManager />
-      <Header onOpenRegister={openRegister} />
+      <Header isDark={isDark} onToggleTheme={toggleTheme} />
 
       <main>
         <Routes>
-          <Route path="/" element={<HomePage onOpenRegister={openRegister} />} />
+          <Route path="/" element={<HomePage isDark={isDark} />} />
+          {/* Tạm ẩn route trang Tin tức & Chi tiết bài viết nội bộ
           <Route path="/tin-tuc" element={<NewsPage />} />
-          <Route path="/bai-viet/:slug" element={<ArticlePage onShowToast={showToast} />} />
-          <Route path="*" element={<HomePage onOpenRegister={openRegister} />} />
+          <Route path="/bai-viet/:slug" element={<ArticlePage />} />
+          */}
+          <Route path="*" element={<HomePage isDark={isDark} />} />
         </Routes>
       </main>
 
       <Footer />
-
-      <RegisterModal
-        isOpen={registerState.open}
-        eventName={registerState.eventName}
-        onClose={closeRegister}
-        onSuccess={showToast}
-      />
-
       <BackToTop />
-      <Toast message={toastMessage} />
     </>
   );
 }

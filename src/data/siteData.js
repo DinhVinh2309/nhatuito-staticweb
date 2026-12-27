@@ -7,110 +7,107 @@
 
 export const SITE_INFO = {
   name: 'Nhà Tụi Tớ',
-  subName: 'Công tác xã hội & Tình nguyện',
-  tagline: 'Gom nắng nhỏ, gửi yêu thương to',
+  subName: 'Từ trái tim đến trái tim',
+  tagline: 'Xây nhiệt huyết - Dựng tuổi trẻ - Kết ý chí - Nối vòng tay',
   domain: 'https://nhatuito.io.vn',
-  email: 'xinchaonhatuito@gmail.com',
-  hotline: '0909 123 456',
-  location: 'TP. Hồ Chí Minh & các tỉnh thành',
-  schedule: 'Sinh hoạt cuối tuần (T7 – CN)',
+  email: 'nhatuito0@gmail.com',
+  location: 'Phường An Hội Tây, TP. Hồ Chí Minh',
   social: {
-    facebook: 'https://facebook.com',
-    instagram: 'https://instagram.com',
-    tiktok: 'https://tiktok.com'
-  }
+    facebook: 'https://web.facebook.com/nhatuito',
+    instagram: 'https://instagram.com/nhatuitoo'
+    }
 };
 
 export const PROJECT_BADGES = [
-  { name: 'Tủ Sách Ước Mơ', iconKey: 'book' },
-  { name: 'Áo Ấm Mùa Đông', iconKey: 'shirt' },
-  { name: 'Đêm Hội Trăng Rằm', iconKey: 'sparkles' },
-  { name: 'Phiên Chợ Xanh', iconKey: 'leaf' },
-  { name: 'Vẽ Tường Sắc Màu', iconKey: 'palette' }
+  { name: 'Bữa Ăn Yêu Thương', iconKey: 'book' },
+  { name: 'Tết Cùng Nhà Tụi Tớ', iconKey: 'shirt' },
+  { name: 'Gieo Mầm Xuân', iconKey: 'sparkles' },
+  { name: 'Hội Trại Tiếp Bước', iconKey: 'leaf' },
+  { name: 'Hội Chợ Hè', iconKey: 'palette' }
 ];
 
 export const ABOUT_HIGHLIGHTS = [
-  '100% nguồn quỹ và hiện vật được sao kê công khai, minh bạch sau từng chuyến đi.',
-  'Hơn 190 tình nguyện viên trẻ trung, sáng tạo cùng lan tỏa năng lượng tích cực.',
-  'Đồng hành bền vững cùng các điểm trường vùng cao và mái ấm thiếu nhi.'
+  '100% hoạt động thiện nguyện đều được thực hiện bởi các bạn trẻ.',
+  'Hơn 20 tình nguyện viên trẻ trung, sáng tạo cùng lan tỏa năng lượng tích cực.',
+  'Đồng hành bền vững cùng với thanh niên và thiếu nhi.'
 ];
 
 export const STATS = [
-  { iconKey: 'sprout', target: 28, suffix: '+', label: 'Chiến dịch đã thực hiện', theme: 'peach' },
-  { iconKey: 'heart', target: 190, suffix: '+', label: 'Tình nguyện viên đồng hành', theme: 'butter' },
-  { iconKey: 'gift', target: 3600, suffix: '+', label: 'Phần quà & cuốn sách trao tay', theme: 'mint' },
-  { iconKey: 'home', target: 14, suffix: '', label: 'Điểm trường & mái ấm ghé thăm', theme: 'lavender' }
+  { iconKey: 'sprout', target: 20, suffix: '+', label: 'Hoạt động đã thực hiện', theme: 'peach' },
+  { iconKey: 'heart', target: 20, suffix: '+', label: 'Tình nguyện viên đồng hành', theme: 'butter' },
+  { iconKey: 'gift', target: 100, suffix: '+', label: 'Phần quà & cuốn sách trao tay', theme: 'mint' },
+  { iconKey: 'home', target: 500, suffix: '+', label: 'Thanh niên & thiếu nhi tham gia', theme: 'lavender' }
 ];
 
 export const GROUP_PHOTOS = [
   {
     id: 'photo-1',
-    src: '/images/gallery-1.jpg',
-    title: 'Cả nhà ở điểm trường Nậm Pồ',
-    date: 'Tháng 11/2026',
-    location: 'Điện Biên',
+    src: '/images/hinhtapthe.jpg',
+    title: 'Thành lâp Nhà Tụi Tớ',
+    date: 'Tháng 7/2025',
+    location: 'Nhà Văn hóa Khu phố',
     caption:
-      'Chuyến đi 3 ngày đầy nắng gió nhưng ai cũng cười tít mắt vì nụ cười của các em nhỏ.',
+      'Thành lập Nhà Tụi Tớ với mong muốn tạo ra một “ngôi nhà nhỏ” - nơi lưu giữ, chia sẻ và lan tỏa những khoảnh khắc đẹp, hoạt động sôi nổi và câu chuyện ý nghĩa của tập thể.',
     tilt: '-2.2deg',
     tapeColor: 'washi-peach',
     tapeTilt: '-3deg'
   },
   {
     id: 'photo-2',
-    src: '/images/gallery-2.svg',
-    title: 'Ngày hội vẽ tường sắc màu',
-    date: 'Tháng 10/2026',
-    location: 'Bình Phước',
+    src: '/images/sinhhoathe.jpg',
+    title: '[MHX 2025] Địa phương và Trường học - Cùng lan tỏa mùa hè ý nghĩa',
+    date: 'Tháng 7/2025',
+    location: 'Nhà Văn hóa Khu phố',
     caption:
-      'Mặt ai cũng dính sơn pastel nhưng bức tường cầu vồng tặng các bé mầm non đẹp mê ly!',
+      'Trong 2 tuần vừa qua, hoạt động sinh hoạt hè tại Chi đoàn khu phố 10 và 14 đã diễn ra vô cùng sôi nổi nhờ sự đồng hành hỗ trợ nhiệt tình của các bạn sinh viên Trường Đại học Sư phạm TP. Hồ Chí Minh (HCMUE). Với sức trẻ, sự sáng tạo và lòng nhiệt huyết, các bạn đã mang đến cho thiếu nhi địa phương những trò chơi và hoạt động thú vị, góp phần tạo nên một mùa hè thật sự đáng nhớ.!',
     tilt: '2deg',
     tapeColor: 'washi-mint',
     tapeTilt: '2.5deg'
   },
   {
     id: 'photo-3',
-    src: '/images/gallery-3.svg',
-    title: 'Đêm đàn hát sau phiên chợ gây quỹ',
-    date: 'Tháng 09/2026',
-    location: 'TP. Hồ Chí Minh',
+    src: '/images/daihoidiem.jpg',
+    title: 'Đai hội điểm cấp cơ sở nhiệm ky 2025 – 2026',
+    date: 'Tháng 08/2025',
+    location: 'Nhà Văn hóa Khu phố',
     caption:
-      'Ngồi quây quần bên tấm thảm kẻ caro, nghe tiếng guitar và tổng kết quỹ cùng tụi tớ.',
+      'Vừa qua, Chi đoàn Khu phố 10 vinh dự được chọn là đơn vị tổ chức Đại hội điểm cấp cơ sở - Đại hội Chi đoàn Khu phố 10 lần thứ I, nhiệm kỳ 2025 - 2026. Đại hội đã khép lại với sự thành công tốt đẹp.',
     tilt: '-1.5deg',
     tapeColor: 'washi-butter',
     tapeTilt: '-2deg'
   },
   {
     id: 'photo-4',
-    src: '/images/gallery-4.svg',
-    title: 'Sinh nhật Nhà Tụi Tớ tròn 3 tuổi',
-    date: 'Tháng 08/2026',
-    location: 'Nhà chung Tụi Tớ',
+    src: '/images/buaanyeuthuong.jpg',
+    title: 'Bữa Ăn Yêu Thương lần 2',
+    date: 'Tháng 05/2026',
+    location: 'Thành phố Hồ Chí Minh',
     caption:
-      'Ba năm đồng hành, hàng trăm cái ôm và vô vàn kỷ niệm không bao giờ quên.',
+      'Tiếp nối hành trình trao gửi yêu thương, Nhà Tụi Tớ đã thực hiện lần thứ 2 chương trình “Bữa Ăn Yêu Thương” với mong muốn mang đến những suất cơm đủ đầy và ấm áp cho những hoàn cảnh còn khó khăn.',
     tilt: '2.4deg',
     tapeColor: 'washi-lavender',
     tapeTilt: '3deg'
   },
   {
     id: 'photo-5',
-    src: '/images/activity-midautumn.svg',
-    title: 'Cùng bé làm đèn ông sao Trung Thu',
-    date: 'Tháng 09/2026',
-    location: 'Mái ấm Hoa Hướng Dương',
+    src: '/images/sinhnhatntt.jpg',
+    title: 'Nhà Tụi Tớ tròn 1 tuổi & Trại Tiếp Bước lần 1',
+    date: 'Tháng 07/2026',
+    location: 'Nhà văn hóa Khu phố',
     caption:
-      'Hơn 120 chiếc đèn ông sao tự tay các anh chị và các bé dán giấy kính rực rỡ.',
+      'Một năm không quá dài, nhưng đủ để Nhà Tụi Tớ lưu giữ biết bao nụ cười, những lần cùng nhau cố gắng và những hành trình đầy ý nghĩa.',
     tilt: '-1.9deg',
     tapeColor: 'washi-sky',
     tapeTilt: '-2.5deg'
   },
   {
     id: 'photo-6',
-    src: '/images/activity-books.svg',
-    title: 'Xếp gọn Tủ Sách Ước Mơ số 07',
-    date: 'Tháng 07/2026',
-    location: 'Lâm Đồng',
+    src: '/images/tiepbuoc2.jpg',
+    title: 'Trại Tiếp Bước lần 2 - Hành trình Hoa lửa',
+    date: 'Tháng 08/2026',
+    location: 'Nhà văn hóa Khu phố',
     caption:
-      '500 cuốn truyện tranh, sách kỹ năng và bách khoa thiếu nhi đã có ngôi nhà mới.',
+      'Sáng ngày 9/8 vừa qua, hành trình Tiếp Bước lần II Năm 2026 - Hành trình Hoa Lửa đã chính thức bắt đầu với những thử thách đầu tiên đầy sôi nổi và nhiệt huyết.',
     tilt: '1.7deg',
     tapeColor: 'washi-peach',
     tapeTilt: '2deg'
@@ -120,90 +117,91 @@ export const GROUP_PHOTOS = [
 export const UPCOMING_EVENTS = [
   {
     id: 'evt-1',
-    day: '22',
-    month: 'Tháng 12',
-    title: 'Chiến dịch Áo Ấm Mùa Đông 2026',
-    category: 'Thiện nguyện',
+    day: '~',
+    month: 'Tháng 1',
+    title: 'Chuỗi hoạt động Tết cùng Nhà Tụi Tớ 2027',
+    category: 'Thiện nguyện & Tập thể',
     categoryTheme: 'peach',
     theme: 'peach',
     status: 'open',
-    statusLabel: 'Đang mở đăng ký',
-    time: '06:30 – 17:30',
-    location: 'Điểm trường tiểu học Đam Rông, Lâm Đồng',
+    statusLabel: 'Sắp diễn ra',
+    time: '~',
+    location: 'Địa bàn phường An Hội Tây',
     slots: 'Còn 12/30 suất TNV',
     progress: 60,
     description:
-      'Trao tặng 150 áo khoác ấm, khăn len, vở mới và tổ chức ngày hội trò chơi dân gian cho các em nhỏ vùng cao.'
+      'Chuỗi hoạt động ý nghĩa dịp Tết 2027: Gói bánh tét, trao quà Tết và tổ chức hoạt động thanh niên tại địa bàn phường An Hội Tây.'
   },
   {
     id: 'evt-2',
-    day: '04',
+    day: '~',
     month: 'Tháng 01',
-    title: 'Phiên Chợ Xanh Gây Quỹ Tết Ấm',
+    title: 'Chiến dịch gây quỹ Gieo Mầm Xuân 2027',
     category: 'Gây quỹ',
     categoryTheme: 'mint',
     theme: 'mint',
     status: 'open',
-    statusLabel: 'Đang mở đăng ký',
-    time: '08:00 – 19:00',
-    location: 'Công viên Gia Định, TP. Hồ Chí Minh',
+    statusLabel: 'Sắp diễn ra',
+    time: '~',
+    location: 'Địa bàn phường An Hội Tây',
     slots: 'Còn 15 suất gian hàng',
     progress: 50,
     description:
-      'Bán túi tote vẽ tay, sen đá mini, bánh quy nhà làm và workshop tô tượng để gây quỹ quà Tết cho bà con.'
+      'Hoạt động gây quỹ thường niên dịp Tết 2027: Bao lì xì, các sản phẩm do tình nguyện viên Nhà Tụi Tớ thực hiện.'
   },
   {
     id: 'evt-3',
-    day: '18',
+    day: '~',
     month: 'Tháng 01',
-    title: 'Gói Bánh Tét — Trao Xuân Yêu Thương',
+    title: 'Bánh Chưng Xanh - Tết An Lành 2027',
     category: 'Sự kiện',
     categoryTheme: 'butter',
     theme: 'butter',
     status: 'soon',
-    statusLabel: 'Sắp mở đăng ký',
-    time: '07:30 – 16:00',
-    location: 'Mái ấm Tình Thương Quận 8',
+    statusLabel: 'Dự kiến',
+    time: '17:30 – ~',
+    location: 'Nhà văn hóa Khu phố',
     slots: 'Dự kiến 40 tình nguyện viên',
     progress: 25,
     description:
-      'Cùng các cô chú và tụi nhỏ gói bánh tét, trang trí cành mai giấy và gửi tặng 100 phần quà Tết nghĩa tình.'
+      'Trải nghiệm gói bánh truyền thống và tổ chức hoạt động thanh niên tại địa bàn phường An Hội Tây.'
   },
   {
     id: 'evt-4',
-    day: '08',
-    month: 'Tháng 02',
-    title: 'Workshop Giao Lưu Thành Viên Mới — Nhà Có Khách',
-    category: 'Góc sẻ chia',
+    day: '~',
+    month: 'Tháng 01',
+    title: 'Hội trại Xuân 2027 - Tiếp bước thanh xuân',
+    category: 'Hội trại',
     categoryTheme: 'lavender',
     theme: 'lavender',
     status: 'soon',
-    statusLabel: 'Sắp mở đăng ký',
-    time: '14:00 – 17:30',
+    statusLabel: 'Dự kiến',
+    time: '14:00 – 20:30',
     location: 'Tiệm Trà Nắng Nhỏ, Quận 3',
     slots: 'Mở cửa tự do cho bạn mới',
     progress: 35,
     description:
-      'Buổi gặp mặt siêu dễ thương để làm quen, chơi boardgame, nghe kể chuyện đi tình nguyện và tìm ban phù hợp.'
+      'Hội trại thường niên dịp Tết 2027: Trải nghiệm các trò chơi tập thể, giao lưu và chia sẻ kinh nghiệm tình nguyện.'
   }
 ];
 
 export const NEWS_POSTS = [
   {
-    slug: 'dem-hoi-trang-ram-cho-em-2026',
-    title: 'Đêm Hội Trăng Rằm Cho Em: 120 chiếc đèn ông sao và tiếng cười giòn tan',
-    shortTitle: 'Đêm Hội Trăng Rằm Cho Em',
-    category: 'Thiện nguyện',
+    slug: 'hoi-trai-tiep-buoc-2',
+    facebookUrl: 'https://web.facebook.com/share/p/1dsYkJptR3/', // Dán link bài viết Facebook cụ thể tại đây
+    title: 'Hội Trại Tiếp Bước lần 2: Hành trình Hoa Lửa',
+    shortTitle: 'Hội Trại Tiếp Bước lần 2: Hành trình Hoa Lửa',
+    category: 'Hội trại',
     categoryTheme: 'peach',
     blockTheme: 'sky',
-    date: '2026-11-28',
-    dateDisplay: '28/11/2026',
+    date: '2026-08-15',
+    dateDisplay: '15/08/2026',
     readTime: '4 phút đọc',
-    author: 'Ban Truyền Thông Nhà Tụi Tớ',
-    cover: '/images/activity-midautumn.svg',
+    author: 'Nhà Tụi Tớ',
+    cover: '/images/tiepbuoc2news.jpg',
     featured: true,
     excerpt:
-      'Một buổi tối dịu dàng đầy ánh nến, bánh trung thu nhà làm và hàng trăm nụ cười rạng rỡ của các em nhỏ tại Mái ấm Hoa Hướng Dương.',
+      'Sáng ngày 9/8 vừa qua, hành trình Tiếp Bước lần II Năm 2026 - Hành trình Hoa Lửa đã chính thức bắt đầu với những thử thách đầu tiên đầy sôi nổi và nhiệt huyết.',
     tags: ['Trung Thu', 'Thiện nguyện', 'Mái ấm', 'Thiếu nhi'],
     content: `
       <p class="lead">Tối cuối tuần vừa qua, hơn 35 tình nguyện viên của <strong>Nhà Tụi Tớ</strong> đã cùng nhau biến khoảng sân nhỏ của Mái ấm Hoa Hướng Dương thành một bầu trời đầy sao lấp lánh sắc màu pastel.</p>
@@ -232,20 +230,21 @@ export const NEWS_POSTS = [
     `
   },
   {
-    slug: 'tu-sach-uoc-mo-vung-cao-so-07',
-    title: 'Tủ Sách Ước Mơ số 07: Mang 500 trang sách mới đến với học trò cao nguyên',
-    shortTitle: 'Tủ Sách Ước Mơ số 07',
-    category: 'Thiện nguyện',
+    slug: 'hoi-cho-he-2026',
+    facebookUrl: 'https://web.facebook.com/share/p/1JeQgtr4aH/', // Dán link bài viết Facebook cụ thể tại đây
+    title: 'Hội chợ Hè 2026: Phiên chợ và những món quà nhỏ xinh',
+    shortTitle: 'Hội chợ Hè 2026',
+    category: 'Sinh hoạt Hè',
     categoryTheme: 'mint',
     blockTheme: 'coral',
-    date: '2026-11-12',
-    dateDisplay: '12/11/2026',
+    date: '2026-08-14',
+    dateDisplay: '14/08/2026',
     readTime: '5 phút đọc',
-    author: 'Minh Thư & Nhóm Sách Xanh',
-    cover: '/images/activity-books.svg',
+    author: 'Nhà Tụi Tớ',
+    cover: '/images/hoichohe.jpg',
     featured: true,
     excerpt:
-      'Hành trình góp nhặt từng cuốn truyện tranh, sách khoa học vui và tự tay đóng kệ gỗ để mở ra góc đọc sách lung linh cho trường tiểu học vùng xa.',
+      'Hội chợ Hè của Nhà Tụi Tớ đã mang đến một ngày thật đặc biệt dành cho các em thiếu nhi - nơi mỗi nụ cười đều là một món quà, mỗi trải nghiệm đều trở thành một kỷ niệm đẹp của tuổi thơ.',
     tags: ['Tủ sách', 'Giáo dục', 'Vùng cao', 'Thiện nguyện'],
     content: `
       <p class="lead">Với niềm tin rằng mỗi cuốn sách hay là một cánh cửa mở ra thế giới rộng lớn, dự án <strong>Tủ Sách Ước Mơ</strong> của Nhà Tụi Tớ vừa hoàn thành điểm dừng chân thứ 7 tại một điểm trường nhỏ giữa đồi chè Lâm Đồng.</p>
@@ -267,20 +266,21 @@ export const NEWS_POSTS = [
     `
   },
   {
-    slug: 'phien-cho-xanh-gay-quy-cuoi-tuan',
-    title: 'Phiên Chợ Xanh Cuối Tuần: Gây quỹ thành công hơn 28 triệu đồng cho Áo Ấm Mùa Đông',
-    shortTitle: 'Phiên Chợ Xanh Gây Quỹ',
+    slug: 'gieo-mam-xuan-2026',
+    facebookUrl: 'https://web.facebook.com/share/p/1FE8XNSeKu/', // Dán link bài viết Facebook cụ thể tại đây
+    title: 'Trao Quà Chiến Dịch Gieo Mầm Xuân 2026',
+    shortTitle: 'Trao Quà Chiến Dịch Gieo Mầm Xuân 2026',
     category: 'Gây quỹ',
     categoryTheme: 'butter',
     blockTheme: 'butter',
-    date: '2026-10-25',
-    dateDisplay: '25/10/2026',
+    date: '2026-01-28',
+    dateDisplay: '28/01/2026',
     readTime: '3 phút đọc',
-    author: 'Ban Tài Chính & Sự Kiện',
-    cover: '/images/activity-fundraiser.svg',
+    author: 'Nhà Tụi Tớ',
+    cover: '/images/gieomamxuan.jpg',
     featured: true,
     excerpt:
-      'Từ những chiếc túi tote vẽ tay, chậu sen đá bé xíu đến mẻ bánh quy thơm bơ — tất cả đã hóa thành những chiếc áo ấm sẵn sàng lên đường.',
+      'Hưởng ứng cao điểm Chiến dịch Xuân tình nguyện 2026, Nhà Tụi Tớ phối hợp cùng Liên Chi đoàn Khu phố 10, 11, 14, 15 và Đoàn phường An Hội Tây đã tổ chức chương trình “Xuân sẻ chia – Vì đàn em thân yêu”',
     tags: ['Gây quỹ', 'Phiên chợ xanh', 'Handmade', 'Minh bạch'],
     content: `
       <p class="lead">Hai ngày cuối tuần ngập nắng tại Phiên Chợ Xanh đã khép lại với con số vượt ngoài mong đợi: <strong>28.450.000 VNĐ</strong> lợi nhuận 100% được chuyển thẳng vào quỹ <em>Áo Ấm Mùa Đông 2026</em>.</p>

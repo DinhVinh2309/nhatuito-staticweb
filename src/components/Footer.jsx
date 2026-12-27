@@ -23,7 +23,7 @@ export default function Footer() {
           <div className="footer-about">
             <Link to="/" className="brand">
               <span className="brand-icon">
-                <img src="/favicon.svg" alt="" width="30" height="30" />
+                <img src="/images/logo.png" alt="Logo Nhà Tụi Tớ" width="42" height="42" />
               </span>
               <span>
                 {SITE_INFO.name}
@@ -31,7 +31,7 @@ export default function Footer() {
               </span>
             </Link>
             <p>
-              Tổ chức công tác xã hội của những bạn trẻ nhiệt huyết, cùng nhau kiến tạo những chuyến đi thiện nguyện ấm áp, gần gũi và đầy sắc màu.
+              Nhóm công tác xã hội của những bạn trẻ nhiệt huyết, cùng nhau kiến tạo những chuyến đi thiện nguyện ấm áp, gần gũi và đầy sắc màu.
             </p>
             <div className="social-links">
               <a className="social-pill" href={SITE_INFO.social.facebook} target="_blank" rel="noopener noreferrer">
@@ -39,9 +39,6 @@ export default function Footer() {
               </a>
               <a className="social-pill" href={SITE_INFO.social.instagram} target="_blank" rel="noopener noreferrer">
                 <FaInstagram size={15} /> Instagram
-              </a>
-              <a className="social-pill" href={SITE_INFO.social.tiktok} target="_blank" rel="noopener noreferrer">
-                <FaTiktok size={14} /> TikTok
               </a>
             </div>
           </div>
@@ -54,7 +51,11 @@ export default function Footer() {
               <li><a href="/#hoat-dong-noi-bat" onClick={(e) => handleSectionLink(e, 'hoat-dong-noi-bat')}>Các hoạt động nổi bật</a></li>
               <li><a href="/#hinh-tap-the" onClick={(e) => handleSectionLink(e, 'hinh-tap-the')}>Hình tập thể</a></li>
               <li><a href="/#sap-toi" onClick={(e) => handleSectionLink(e, 'sap-toi')}>Hoạt động sắp tới</a></li>
-              <li><Link to="/tin-tuc">Trang Tin tức</Link></li>
+              <li>
+                <a href={SITE_INFO.social.facebook} target="_blank" rel="noopener noreferrer">
+                  Trang Tin tức (Facebook)
+                </a>
+              </li>
             </ul>
           </div>
 
