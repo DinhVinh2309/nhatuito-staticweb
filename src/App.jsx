@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import { BackToTop } from './components/UiHelpers';
+import { TetPetalsOverlay } from './components/TetDecorations';
 import HomePage from './pages/HomePage';
 // Tạm ẩn trang Tin tức & Chi tiết bài viết nội bộ (mở lại khi cần dùng)
 // import NewsPage from './pages/NewsPage';
@@ -49,6 +50,7 @@ function AppShell() {
   return (
     <>
       <ScrollManager />
+      <TetPetalsOverlay />
       <Header isDark={isDark} onToggleTheme={toggleTheme} />
 
       <main>

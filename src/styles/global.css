@@ -605,10 +605,27 @@ p {
   background: #EFF4F9;
 }
 
+.hero-sky-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero-sky-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 .hero-sky-text {
   position: relative;
-  z-index: 2;
-  padding: 34px 0 6px;
+  z-index: 3;
+  padding: 36px 0 8px;
 }
 
 .hero-centered-copy {
@@ -658,8 +675,9 @@ p {
 
 .hero-town-wrap {
   position: relative;
+  z-index: 2;
   width: 100%;
-  margin-top: -18px;
+  margin-top: -10px;
   line-height: 0;
   pointer-events: none;
 }
@@ -673,6 +691,7 @@ p {
 /* Smooth Flat-Vector Neighborhood Keyframes */
 .cloud-drift-1 { animation: cloudMove 56s linear infinite; }
 .cloud-drift-2 { animation: cloudMove 72s linear infinite; animation-delay: -26s; }
+.cloud-drift-3 { animation: cloudMove 64s linear infinite; animation-delay: -44s; }
 
 @keyframes cloudMove {
   0% { transform: translateX(-160px); }
@@ -1603,12 +1622,270 @@ p {
    CTA Banner
    ========================================================================== */
 .cta-banner {
+  position: relative;
+  overflow: hidden;
   background: #FFF3DA;
   border-radius: var(--radius-xl);
   padding: 52px 44px;
   text-align: center;
   border: 2px solid #F6E2B8;
   box-shadow: var(--shadow-sm);
+}
+
+/* ==========================================================================
+   Pastel Vietnamese Tết Theme: Falling Petals, Branches, Fireworks & Tet Events
+   (100% Solid Pastel — Zero CSS Gradients!)
+   ========================================================================== */
+.tet-petals-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 700;
+}
+
+.tet-petal-drop {
+  position: absolute;
+  top: -28px;
+  opacity: 0;
+  animation-name: tetPetalFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes tetPetalFall {
+  0% {
+    transform: translate3d(0, -10px, 0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(38px, 50vh, 0);
+    opacity: 0.72;
+  }
+  90% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(-16px, 104vh, 0);
+    opacity: 0;
+  }
+}
+
+.tet-petal-spin {
+  display: block;
+  animation: tetPetalSpin 5.5s ease-in-out infinite;
+}
+
+.tet-petal-spin-alt {
+  display: block;
+  animation: tetPetalSpin 6.8s ease-in-out infinite reverse;
+}
+
+@keyframes tetPetalSpin {
+  0%, 100% {
+    transform: rotate(-28deg);
+  }
+  50% {
+    transform: rotate(36deg);
+  }
+}
+
+/* Corner Blossom Branches */
+.tet-corner-branch {
+  position: absolute;
+  top: 0;
+  width: 195px;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.92;
+}
+
+.tet-corner-left {
+  left: -4px;
+}
+
+.tet-corner-right {
+  right: -4px;
+}
+
+.hero-tet-branch {
+  width: 210px;
+  top: -4px;
+}
+
+.section-tet-branch {
+  width: 190px;
+  top: 0;
+}
+
+.cta-tet-branch {
+  width: 165px;
+  top: -4px;
+  opacity: 0.85;
+}
+
+/* Hanging Lantern & Firecracker Gentle Sway */
+.lantern-sway {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: lanternSwing 3.4s ease-in-out infinite;
+}
+
+.lantern-sway-alt {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: lanternSwing 4s ease-in-out infinite;
+  animation-delay: -1.5s;
+}
+
+@keyframes lanternSwing {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+
+/* Dark / Twilight Mode Pastel Fireworks */
+.firework-burst-1 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fireworkPop 3.6s ease-out infinite;
+}
+
+.firework-burst-2 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fireworkPop 4.1s ease-out infinite;
+  animation-delay: -1.3s;
+}
+
+.firework-burst-3 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fireworkPop 3.8s ease-out infinite;
+  animation-delay: -2.4s;
+}
+
+.firework-burst-4 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fireworkPop 4.4s ease-out infinite;
+  animation-delay: -0.7s;
+}
+
+.firework-burst-5 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fireworkPop 4.0s ease-out infinite;
+  animation-delay: -3.1s;
+}
+
+@keyframes fireworkPop {
+  0% {
+    transform: scale(0.12);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.95;
+  }
+  65% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.24);
+    opacity: 0;
+  }
+}
+
+/* Upcoming Events Section — Festive Pastel Tết Palette */
+.section-tet {
+  position: relative;
+  overflow: hidden;
+  background: #FFF3E8;
+  border-top: 2px solid #FAD9CE;
+  border-bottom: 2px solid #FAD9CE;
+}
+
+.section-tet .event-card {
+  position: relative;
+  background: #FFFDF8;
+  border: 1.5px solid #F6C5BC;
+  box-shadow: 0 10px 24px rgba(232, 122, 114, 0.08);
+}
+
+.section-tet .event-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 4px;
+  border-radius: 0 0 6px 6px;
+  background: #F4A59C;
+}
+
+.section-tet .event-card:hover {
+  border-color: #EC7D7A;
+  box-shadow: 0 16px 34px rgba(232, 122, 114, 0.16);
+}
+
+.section-tet .event-date-box.theme-peach { background: #FCD5CE; color: #8F2B29; }
+.section-tet .event-date-box.theme-mint { background: #FDEAA8; color: #7C5108; }
+.section-tet .event-date-box.theme-butter { background: #F5A8A2; color: #5C1A19; }
+.section-tet .event-date-box.theme-lavender { background: #D2ECDC; color: #1F5B3D; }
+
+.section-tet .status-open {
+  background: #FCE5DC;
+  color: #9C2E2B;
+}
+
+.section-tet .status-open .status-dot {
+  background: #E86A66;
+}
+
+.section-tet .status-open .status-dot::after {
+  background: rgba(232, 106, 102, 0.35);
+}
+
+.section-tet .status-soon {
+  background: #FDF0BF;
+  color: #825506;
+}
+
+/* Dark / Twilight Mode Overrides for Tết Events Section */
+[data-theme='dark'] .section-tet {
+  background: #2C2131;
+  border-top-color: #4D3545;
+  border-bottom-color: #4D3545;
+}
+
+[data-theme='dark'] .section-tet .event-card {
+  background: #35283C;
+  border-color: #5C3D4D;
+  box-shadow: 0 12px 28px rgba(10, 7, 18, 0.34);
+}
+
+[data-theme='dark'] .section-tet .event-card::before {
+  background: #E87A77;
+}
+
+[data-theme='dark'] .section-tet .event-date-box.theme-peach { background: #543039; color: #FBC7C0; }
+[data-theme='dark'] .section-tet .event-date-box.theme-mint { background: #4F4024; color: #FCE194; }
+[data-theme='dark'] .section-tet .event-date-box.theme-butter { background: #5C2F35; color: #FCD2CC; }
+[data-theme='dark'] .section-tet .event-date-box.theme-lavender { background: #264237; color: #B4EAD1; }
+
+[data-theme='dark'] .section-tet .status-open {
+  background: #522C34;
+  color: #FBC4BE;
+}
+
+[data-theme='dark'] .section-tet .status-soon {
+  background: #4C3E22;
+  color: #FCE194;
 }
 
 .cta-banner h2 {
@@ -2359,6 +2636,15 @@ p {
 
   .hero-town-wrap {
     margin-top: -10px;
+  }
+
+  .tet-corner-branch {
+    width: 112px;
+    opacity: 0.72;
+  }
+
+  .cta-tet-branch {
+    display: none;
   }
 
   .section {

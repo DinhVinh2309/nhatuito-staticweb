@@ -127,7 +127,7 @@ export const UPCOMING_EVENTS = [
     statusLabel: 'Sắp diễn ra',
     time: '~',
     location: 'Địa bàn phường An Hội Tây',
-    slots: 'Còn 12/30 suất TNV',
+    slots: '30 tình nguyện viên',
     progress: 60,
     description:
       'Chuỗi hoạt động ý nghĩa dịp Tết 2027: Gói bánh tét, trao quà Tết và tổ chức hoạt động thanh niên tại địa bàn phường An Hội Tây.'
@@ -144,7 +144,7 @@ export const UPCOMING_EVENTS = [
     statusLabel: 'Sắp diễn ra',
     time: '~',
     location: 'Địa bàn phường An Hội Tây',
-    slots: 'Còn 15 suất gian hàng',
+    slots: '10 phần quà gây quỹ',
     progress: 50,
     description:
       'Hoạt động gây quỹ thường niên dịp Tết 2027: Bao lì xì, các sản phẩm do tình nguyện viên Nhà Tụi Tớ thực hiện.'
@@ -161,7 +161,7 @@ export const UPCOMING_EVENTS = [
     statusLabel: 'Dự kiến',
     time: '17:30 – ~',
     location: 'Nhà văn hóa Khu phố',
-    slots: 'Dự kiến 40 tình nguyện viên',
+    slots: '20 phần quà',
     progress: 25,
     description:
       'Trải nghiệm gói bánh truyền thống và tổ chức hoạt động thanh niên tại địa bàn phường An Hội Tây.'
@@ -178,7 +178,7 @@ export const UPCOMING_EVENTS = [
     statusLabel: 'Dự kiến',
     time: '14:00 – 20:30',
     location: 'Tiệm Trà Nắng Nhỏ, Quận 3',
-    slots: 'Mở cửa tự do cho bạn mới',
+    slots: '30 trại sinh',
     progress: 35,
     description:
       'Hội trại thường niên dịp Tết 2027: Trải nghiệm các trò chơi tập thể, giao lưu và chia sẻ kinh nghiệm tình nguyện.'

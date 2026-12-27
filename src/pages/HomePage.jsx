@@ -27,6 +27,7 @@ import {
 import NeighborhoodHero from '../components/NeighborhoodHero';
 import { AnimatedCounter, Reveal } from '../components/UiHelpers';
 import { LightboxModal } from '../components/Modals';
+import { TetCornerBranch } from '../components/TetDecorations';
 import {
   ABOUT_HIGHLIGHTS,
   GROUP_PHOTOS,
@@ -308,16 +309,18 @@ export default function HomePage({ isDark }) {
         </div>
       </section>
 
-      {/* 6. CÁC HOẠT ĐỘNG SẮP TỚI */}
-      <section className="section section-mint" id="sap-toi">
-        <div className="container">
+      {/* 6. CÁC HOẠT ĐỘNG SẮP TỚI (Màu sắc Tết Pastel & Cành hoa mai/đào + Pháo Tết) */}
+      <section className="section section-tet" id="sap-toi">
+        <TetCornerBranch side="left" variant="mai" showFirecracker className="section-tet-branch" />
+        <TetCornerBranch side="right" variant="dao" showFirecracker={false} className="section-tet-branch" />
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <Reveal className="section-header-center">
             <span className="kicker">
-              <LuCalendar size={14} /> Hẹn gặp nhau nhé
+              <LuCalendar size={14} /> Đón Xuân cùng tụi tớ
             </span>
             <h2>Các hoạt động sắp tới</h2>
             <p>
-              Cùng theo dõi lịch các chương trình và chiến dịch sắp diễn ra của đại gia đình Nhà Tụi Tớ nhé!
+              Cùng theo dõi lịch các chương trình và chiến dịch mùa Tết sắp diễn ra của đại gia đình Nhà Tụi Tớ nhé!
             </p>
           </Reveal>
 
@@ -376,22 +379,26 @@ export default function HomePage({ isDark }) {
         <div className="container">
           <Reveal>
             <div className="cta-banner">
-              <span className="kicker">
-                <LuHeartHandshake size={14} /> Luôn mở cửa chào đón bạn
-              </span>
-              <h2>Muốn trở thành một mảnh ghép của Nhà Tụi Tớ?</h2>
-              <p>
-                Dù bạn thích chụp ảnh, vẽ vời, gói quà hay chỉ đơn giản muốn góp thêm một đôi tay và một nụ cười - Nhà Tụi Tớ luôn có một vị trí thật ấm dành cho bạn!
-              </p>
-              <div className="cta-actions">
-                <a
-                  href={SITE_INFO.social.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-coral btn-pill"
-                >
-                  <LuNewspaper size={15} /> Ghé Fanpage Nhà Tụi Tớ <LuExternalLink size={15} />
-                </a>
+              <TetCornerBranch side="left" variant="dao" showFirecracker={false} className="cta-tet-branch" />
+              <TetCornerBranch side="right" variant="mai" showFirecracker className="cta-tet-branch" />
+              <div style={{ position: 'relative', zIndex: 2 }}>
+                <span className="kicker">
+                  <LuHeartHandshake size={14} /> Luôn mở cửa chào đón bạn
+                </span>
+                <h2>Muốn trở thành một mảnh ghép của Nhà Tụi Tớ?</h2>
+                <p>
+                  Dù bạn thích chụp ảnh, vẽ vời, gói quà hay chỉ đơn giản muốn góp thêm một đôi tay và một nụ cười - Nhà Tụi Tớ luôn có một vị trí thật ấm dành cho bạn!
+                </p>
+                <div className="cta-actions">
+                  <a
+                    href={SITE_INFO.social.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-coral btn-pill"
+                  >
+                    <LuNewspaper size={15} /> Ghé Fanpage Nhà Tụi Tớ <LuExternalLink size={15} />
+                  </a>
+                </div>
               </div>
             </div>
           </Reveal>
