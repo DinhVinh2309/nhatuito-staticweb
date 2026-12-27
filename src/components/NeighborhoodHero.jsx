@@ -203,7 +203,7 @@ export default function NeighborhoodHero({ isDark = false }) {
       <div className="hero-sky-text">
         <div className="container">
           <div className="hero-centered-copy">
-            <span className="hero-pill-kicker">XUÂN BÍNH NGỌ · NHÀ TỤI TỚ</span>
+            <span className="hero-pill-kicker">XUÂN ĐINH MÙI · NHÀ TỤI TỚ</span>
             <h1>
               Gom Nắng Nhỏ
               <br />
