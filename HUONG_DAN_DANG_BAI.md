@@ -1,73 +1,54 @@
-# Hướng dẫn cập nhật nội dung & Deploy website Nhà Tụi Tớ
+# Hướng dẫn cập nhật nội dung website Nhà Tụi Tớ (React Static)
 
-Tất cả nội dung động của website (bài tin tức, hình tập thể, hoạt động sắp tới, con số nổi bật) đều nằm gọn trong **1 file duy nhất**: [`js/data.js`](js/data.js). Bạn không cần cài đặt hay chạy lệnh build nào cả!
+Toàn bộ dữ liệu bài tin tức, hình tập thể, hoạt động sắp tới và các con số nổi bật đều nằm gọn trong **1 file duy nhất**: [`src/data/siteData.js`](src/data/siteData.js).
 
 ---
 
 ## 1. Cách đăng bài Tin tức mới
 
-1. **Chép ảnh bìa** bài viết (nên dùng `.jpg` hoặc `.webp`, dung lượng dưới 500KB) vào thư mục `assets/images/`, ví dụ: `assets/images/chien-dich-moi.jpg`.
-2. Mở file `js/data.js`, tìm mảng `posts: [` và **thêm 1 khối mới lên đầu danh sách** theo mẫu:
+1. **Chép ảnh bìa** bài viết (`.jpg` hoặc `.webp`, dưới 500KB) vào thư mục `public/images/`, ví dụ: `public/images/chien-dich-moi.jpg`.
+2. Mở file `src/data/siteData.js`, tìm mảng `NEWS_POSTS = [` và **thêm 1 khối mới lên đầu danh sách**:
 
 ```js
 {
-  slug: "ten-bai-viet-khong-dau-2026", // duy nhất, không dấu, cách nhau bằng dấu gạch ngang
-  title: "Tiêu đề bài viết mới của Nhà Tụi Tớ",
-  category: "Thiện nguyện", // "Thiện nguyện" | "Gây quỹ" | "Góc sẻ chia" | "Sự kiện"
-  categoryTheme: "peach", // "peach" | "mint" | "butter" | "lavender" | "sky"
-  date: "2026-12-25", // định dạng YYYY-MM-DD để sắp xếp mới nhất
-  dateDisplay: "25/12/2026",
-  readTime: "4 phút đọc",
-  author: "Ban Truyền Thông Nhà Tụi Tớ",
-  cover: "assets/images/chien-dich-moi.jpg",
-  featured: true, // đặt true nếu muốn hiện ở mục "Các hoạt động nổi bật" ngoài Trang chủ
-  excerpt: "Đoạn tóm tắt ngắn gọn 1–2 câu hiển thị trên thẻ bài viết.",
-  tags: ["Thiện nguyện", "Nhà Tụi Tớ"],
+  slug: 'ten-bai-viet-khong-dau-2026',
+  title: 'Tiêu đề đầy đủ của bài viết',
+  shortTitle: 'Tiêu đề gọn cho thẻ nổi bật',
+  category: 'Thiện nguyện', // 'Thiện nguyện' | 'Gây quỹ' | 'Góc sẻ chia' | 'Sự kiện'
+  categoryTheme: 'peach', // 'peach' | 'mint' | 'butter' | 'lavender' | 'sky'
+  blockTheme: 'sky', // 'sky' | 'coral' | 'butter' | 'lavender' (màu khối ở Trang chủ)
+  date: '2026-12-28',
+  dateDisplay: '28/12/2026',
+  readTime: '4 phút đọc',
+  author: 'Ban Truyền Thông Nhà Tụi Tớ',
+  cover: '/images/chien-dich-moi.jpg',
+  featured: true, // true nếu muốn hiện ở 3 thẻ màu nổi bật ngoài Trang chủ
+  excerpt: 'Đoạn tóm tắt ngắn 1–2 câu.',
+  tags: ['Thiện nguyện', 'Nhà Tụi Tớ'],
   content: `
-    <p class="lead">Đoạn mở đầu nổi bật của bài viết...</p>
-    <h2>Tiêu đề mục nhỏ</h2>
-    <p>Nội dung chi tiết câu chuyện...</p>
-    <blockquote>"Trích dẫn đáng nhớ của tình nguyện viên hoặc các bé..."</blockquote>
-    <figure>
-      <img src="assets/images/hinh-minh-hoa-trong-bai.jpg" alt="Mô tả ảnh" />
-      <figcaption>Chú thích ảnh bên dưới.</figcaption>
-    </figure>
+    <p class="lead">Đoạn mở đầu...</p>
+    <h2>Mục nhỏ</h2>
+    <p>Nội dung chi tiết...</p>
   `
 },
 ```
 
-3. Lưu file và `git push` lên nhánh `main` — website trên `nhatuito.io.vn` sẽ tự động cập nhật sau 1–2 phút!
+3. Commit và `git push` lên nhánh `main` — GitHub Actions sẽ tự động `npm run build` và cập nhật lên `https://nhatuito.io.vn` sau 1–2 phút!
 
 ---
 
-## 2. Cách thay hình minh họa bằng hình thật của Nhà Tụi Tớ
+## 2. Cách thay hình minh họa bằng hình thật
 
-- **Ảnh Hero (Trang chủ)**: Thay file `assets/images/hero-illustration.jpg` (hoặc sửa đường dẫn trong `index.html`).
-- **Ảnh Giới thiệu**: Thay file `assets/images/about-illustration.svg` (hoặc đổi sang `.jpg`/`.png` và sửa đường dẫn tương ứng trong `index.html`).
-- **Hình tập thể (Polaroid)**: Chép ảnh tập thể vào `assets/images/` rồi sửa trường `src`, `title`, `date`, `location`, `caption` trong mảng `groupPhotos` của file `js/data.js`.
-
----
-
-## 3. Cách cập nhật Hoạt động sắp tới
-
-Mở `js/data.js`, tìm mảng `upcomingEvents: [` và chỉnh sửa/thêm sự kiện:
-- `status: "open"` → hiển thị chấm xanh nhấp nháy **Đang mở đăng ký**.
-- `status: "soon"` → hiển thị thẻ vàng **Sắp mở đăng ký**.
-
-> **Mẹo**: Nếu tổ chức có sẵn link Google Form đăng ký thật, bạn có thể thay nút mở modal trong `js/home.js` bằng thẻ `<a href="LINK_GOOGLE_FORM" target="_blank">`.
+- Chép ảnh thật của Nhà Tụi Tớ vào thư mục `public/images/`.
+- Sửa đường dẫn `/images/...` tương ứng trong `src/data/siteData.js` (mảng `GROUP_PHOTOS` cho hình tập thể, `NEWS_POSTS` cho bài viết) hoặc `src/pages/HomePage.jsx` (ảnh ở mục _Về Nhà Tụi Tớ_).
 
 ---
 
-## 4. Cách bật GitHub Pages & Trỏ tên miền `nhatuito.io.vn`
+## 3. Chạy thử trên máy trước khi push
 
-1. Push toàn bộ mã nguồn lên repository GitHub (nhánh `main`).
-2. Trên GitHub, vào **Settings → Pages**:
-   - Mục **Build and deployment → Source**: chọn **GitHub Actions** (đã có sẵn file `.github/workflows/deploy.yml`).
-   - Mục **Custom domain**: nhập `nhatuito.io.vn` (file `CNAME` cũng đã được tạo sẵn) và tích chọn **Enforce HTTPS** sau khi DNS xác thực xong.
-3. Tại nhà cung cấp tên miền `nhatuito.io.vn`, cấu hình DNS:
-   - Thêm 4 bản ghi **A** cho `@` (root domain) trỏ về IP GitHub Pages:
-     - `185.199.108.153`
-     - `185.199.109.153`
-     - `185.199.110.153`
-     - `185.199.111.153`
-   - Thêm bản ghi **CNAME** cho `www` trỏ về `<username-github-cua-ban>.github.io`.
+```bash
+npm install
+npm run dev
+```
+
+Mở đường dẫn `http://localhost:5173` để xem trước ngay lập tức mọi thay đổi.
